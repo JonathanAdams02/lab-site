@@ -4,7 +4,7 @@
     "name": "Neuropsychiatry",
     "uuid": "66b08b71-ed04-461b-bcd2-e35523a1b624"
   },
-  "updated": "2026-11-23T15:18:06.014Z",
+  "updated": "2026-12-07T16:11:13.686Z",
   "projects": [
     {
       "uuid": "abd15368-c687-4da1-9ab3-0f82d9411f39",
@@ -1516,7 +1516,7 @@
       "acronym": "",
       "abstract": "The cerebral organization of cognition and behavior has been set by 2 early opposing hypotheses. According to ‘Cerebral euipotentiality’ hypothesis, the brain functions as a whole, implying that any intact part of a functional brain is capable to carry out the functions which are lost by destruction of the other parts while ‘functional localization’ hypothesis posits specific brain-behavior associations. The functional localization hypothesis has dominated the field in the past decades with consistent observations such as fusiform face area. However, there are some contra-evidences against localization hypothesis such as interindividual differences, distributed responses to a single stimulus, low specificity in brain-behavior associations, and inconsistent symptom-lesion associations. As an intermediate view, the network hypothesis can be an explanation to problematic issues of locationist approach. It refers to that cognitive tasks are performed by networks consisting of multiple discrete brain regions that are functionally connected using a key mechanism degeneracy, ‘equi-finality’. Functional brain imaging studies in healthy subjects provide important evidence regarding the nature of brain-behavior associations, yet studies in brain-damaged patients are crucial to evaluate any hypothesis derived from healthy controls. Neurodegenerative diseases showing early socio-emotional deficits such as frontotemporal dementia, mild cognitive impairment, and Alzheimer’s disease are well suited to clinically validate any network hypothesis derived from studies in healthy subjects. The objectives of the study are to define the social cognitive brain, reveal associations between brain characteristics at the network level and social cognition behavior in healthy subjects, and reveal associations between functional brain characteristics and breakdown of social cognition in pre-symptomatic and symptomatic neurodegeneration. Therefore, the collected MRI and fMRI data from healthy subjects will be used to define social cognitive brain as social brain network and emotional brain network. Next, the network-level characteristics and social cognition performance will be calculated and correlated to investigate whether a network model outperforms a locationist model. Finally, a retrospective FDG-PET study in pre-symptomatic and symptomatic neurodegeneration will be performed to clinically validate the findings of previous analyses.",
       "start": "2020-10-30",
-      "end": "2025-12-31",
+      "end": "2027-12-31",
       "funding": [
         {
           "code": "Own budget, for example: patrimony, inscription fees, gifts",
@@ -1598,7 +1598,7 @@
       "acronym": "",
       "abstract": "There is growing evidence that in people with neurodegenerative diseases, like dementia and Parkinson, wide-spread changes in functional brain connectivity occur much earlier than clinically relevant symptoms of the disease. A key requirement in the development of early predictive models as well as novel interventions targeting synaptic and neuronal integrity is the ability to reliably measure brain function in a natural environment during spontaneous behaviour. Existing advanced neuroimaging techniques are only available in a clinical setting, while existing wearable systems do not offer sufficient spatial coverage and resolution for network analysis and suffer from poor signal quality and significant motion artefacts. Additionally, there is interest from the neuroscientific community to investigate novel electrical brain stimulation approaches which may induce neuroplasticity in the brain. This requires novel electrical stimulation circuits that can provide stimulation deeper into the brain and with higher spatial resolution. This PhD aims to develop a wireless and easy-to-operate high-density (HD)-EEG headset (>64channels) suitable for use in an ambulatory setting under natural behaviour, as well as exploring research purposes for 'electrical interference stimulation'.",
       "start": "2020-09-22",
-      "end": "2025-10-31",
+      "end": "2027-12-31",
       "funding": [
         {
           "code": "FWO fellowships",
@@ -1613,12 +1613,12 @@
         {
           "kind": "funding",
           "authority": "FWO Contract Id",
-          "value": "11K1924N"
+          "value": "11K1922N"
         },
         {
           "kind": "funding",
           "authority": "FWO Contract Id",
-          "value": "11K1922N"
+          "value": "11K1924N"
         }
       ],
       "keywords": [
