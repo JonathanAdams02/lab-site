@@ -1,7 +1,271 @@
 {
   "source": "OpenAlex (https://openalex.org)",
-  "updated": "2026-11-30T15:19:47.837Z",
+  "updated": "2026-12-07T15:09:56.025Z",
   "works": [
+    {
+      "openalex": "W7242399948",
+      "doi": "10.1016/j.jad.2026.122826",
+      "title": "Immune-metabolic depression and electroconvulsive therapy effectiveness in older age",
+      "year": 2026,
+      "date": "2026-12-03",
+      "type": "article",
+      "journal": "Journal of Affective Disorders",
+      "url": "https://doi.org/10.1016/j.jad.2026.122826",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S0165032726016812/pdf",
+      "authors": [
+        {
+          "name": "Floris Q. Tas",
+          "member": false
+        },
+        {
+          "name": "Philip F.P. van Eijndhoven",
+          "member": false
+        },
+        {
+          "name": "May Korkis",
+          "member": false
+        },
+        {
+          "name": "Eric R. van Exel",
+          "member": false
+        },
+        {
+          "name": "Pascal A. Sienaert",
+          "member": true,
+          "orcid": "0000-0002-0650-415X",
+          "openalex": "A5085661145"
+        },
+        {
+          "name": "Rob Kok",
+          "member": false
+        },
+        {
+          "name": "Ton C.M. Vergouwen",
+          "member": false
+        },
+        {
+          "name": "Indira Tendolkar",
+          "member": false
+        },
+        {
+          "name": "Didi Rhebergen",
+          "member": false
+        }
+      ],
+      "author_count": 9
+    },
+    {
+      "openalex": "W7242231042",
+      "doi": "10.21203/rs.3.rs-11623749/v1",
+      "title": "Patient-centered and caregiver-oriented priorities for enhancing neuropsychological practice in neurocognitive disorders: a mixed-method study from the SIGNATURE initiative",
+      "year": 2026,
+      "date": "2026-12-02",
+      "type": "preprint",
+      "journal": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-11623749/v1",
+      "open_access_url": "https://www.researchsquare.com/article/rs-11623749/latest.pdf",
+      "authors": [
+        {
+          "name": "Chiara Cerami",
+          "member": false
+        },
+        {
+          "name": "Debora Spagnolo",
+          "member": false
+        },
+        {
+          "name": "Giulia Funghi",
+          "member": false
+        },
+        {
+          "name": "Claudia Meli",
+          "member": false
+        },
+        {
+          "name": "Andrea Panzavolta",
+          "member": false
+        },
+        {
+          "name": "Helena Briales",
+          "member": false
+        },
+        {
+          "name": "Stefano Francesco Cappa",
+          "member": false
+        },
+        {
+          "name": "Thanos Chatzikostopoulos",
+          "member": false
+        },
+        {
+          "name": "Christian Chicherio",
+          "member": false
+        },
+        {
+          "name": "Florencia Clarens",
+          "member": false
+        },
+        {
+          "name": "Fabricio Ferreira de Oliveira",
+          "member": false
+        },
+        {
+          "name": "Renzo Dori",
+          "member": false
+        },
+        {
+          "name": "Cristina Festari",
+          "member": false
+        },
+        {
+          "name": "Giorgio Fumagalli",
+          "member": false
+        },
+        {
+          "name": "Agustin Ibanez",
+          "member": false
+        },
+        {
+          "name": "Laura Invernizzi",
+          "member": false
+        },
+        {
+          "name": "Fiona Kumfor",
+          "member": false
+        },
+        {
+          "name": "Sarah E. MacPherson",
+          "member": false
+        },
+        {
+          "name": "Gloria Mantineo",
+          "member": false
+        },
+        {
+          "name": "Jordi A. Matías‐Guiu",
+          "member": false
+        },
+        {
+          "name": "Maxime Montembeault",
+          "member": false
+        },
+        {
+          "name": "Florentina Morello García",
+          "member": false
+        },
+        {
+          "name": "Anne Rita Øksengård",
+          "member": false
+        },
+        {
+          "name": "Costanza Papagno",
+          "member": false
+        },
+        {
+          "name": "Rita Pezzati",
+          "member": false
+        },
+        {
+          "name": "Olivier Piguet",
+          "member": false
+        },
+        {
+          "name": "Simone Pomati",
+          "member": false
+        },
+        {
+          "name": "Mario Possenti",
+          "member": false
+        },
+        {
+          "name": "Leonardo Sacco",
+          "member": false
+        },
+        {
+          "name": "Ann‐Katrin Schild",
+          "member": false
+        },
+        {
+          "name": "Marc A. Sollberger",
+          "member": false
+        },
+        {
+          "name": "Miguel Tábuas‐Pereira",
+          "member": false
+        },
+        {
+          "name": "Marianna S. Tsatali",
+          "member": false
+        },
+        {
+          "name": "Magda Tsolaki",
+          "member": false
+        },
+        {
+          "name": "Esther van den Berg",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        },
+        {
+          "name": "Hendrik-Jan van der Waal",
+          "member": false
+        },
+        {
+          "name": "Livia Wright",
+          "member": false
+        },
+        {
+          "name": "Nikki Zimmermann",
+          "member": false
+        },
+        {
+          "name": "Maxime Bertoux",
+          "member": false
+        }
+      ],
+      "author_count": 43
+    },
+    {
+      "openalex": "W7241958138",
+      "doi": "10.64898/2026.12.01.770479",
+      "title": "Temporal dynamics of the competition between scene and people valence during complex social scene judgments",
+      "year": 2026,
+      "date": "2026-12-01",
+      "type": "preprint",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "url": "https://doi.org/10.64898/2026.12.01.770479",
+      "open_access_url": "https://doi.org/10.64898/2026.12.01.770479",
+      "authors": [
+        {
+          "name": "Elahe’ Yargholi",
+          "member": false
+        },
+        {
+          "name": "Timothée Maniquet",
+          "member": false
+        },
+        {
+          "name": "Joost Vennekens",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        },
+        {
+          "name": "Hans P. Op de Beeck",
+          "member": false
+        }
+      ],
+      "author_count": 5
+    },
     {
       "openalex": "W7236256976",
       "doi": "10.1016/j.neubiorev.2026.107097",
@@ -731,6 +995,108 @@
       "author_count": 10
     },
     {
+      "openalex": "W7203637453",
+      "doi": "10.3390/bioengineering13091041",
+      "title": "Multimodal Retinal Imaging for the Detection of Early Alzheimer’s Disease: Combining Biochemical, Structural, and Vascular Biomarkers",
+      "year": 2026,
+      "date": "2026-09-08",
+      "type": "article",
+      "journal": "Bioengineering",
+      "url": "https://doi.org/10.3390/bioengineering13091041",
+      "open_access_url": "https://doi.org/10.3390/bioengineering13091041",
+      "authors": [
+        {
+          "name": "Michiel Ghesquiere",
+          "member": false
+        },
+        {
+          "name": "Eirini Christinaki",
+          "member": false
+        },
+        {
+          "name": "Sophie Lemmens",
+          "member": false
+        },
+        {
+          "name": "Jan Van Eijgen",
+          "member": false
+        },
+        {
+          "name": "Lennert Beeckmans",
+          "member": false
+        },
+        {
+          "name": "Achilleas Ghinis",
+          "member": false
+        },
+        {
+          "name": "Thomas Jacobs",
+          "member": false
+        },
+        {
+          "name": "Karel V Keer",
+          "member": false
+        },
+        {
+          "name": "Zahi Wehbi",
+          "member": false
+        },
+        {
+          "name": "Lies De Groef",
+          "member": false
+        },
+        {
+          "name": "Yasmin Dahdouh-Guebas",
+          "member": false
+        },
+        {
+          "name": "Wouter Charle",
+          "member": false
+        },
+        {
+          "name": "Thomas Vande Casteele",
+          "member": true,
+          "orcid": "0000-0002-1559-4038",
+          "openalex": "A5087545626"
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Greet Vanderlinden",
+          "member": false
+        },
+        {
+          "name": "Koen Van Laere",
+          "member": false
+        },
+        {
+          "name": "Jolien M. Schaeverbeke",
+          "member": false
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Jenny Ceccarini",
+          "member": false
+        },
+        {
+          "name": "Maarten De Vos",
+          "member": false
+        },
+        {
+          "name": "Ingeborg Stalmans",
+          "member": false
+        }
+      ],
+      "author_count": 21
+    },
+    {
       "openalex": "W7211913171",
       "doi": "10.1002/ana.78355",
       "title": "Tracking Socio‐emotional Brain Changes in Premanifest C9orf72 Repeat Expansion Carriers: A Structural and Functional 2‐Year Longitudinal Magnetic Resonance Imaging Study",
@@ -739,7 +1105,7 @@
       "type": "article",
       "journal": "Annals of Neurology",
       "url": "https://doi.org/10.1002/ana.78355",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ana.78355",
+      "open_access_url": "",
       "authors": [
         {
           "name": "Jiaze Sun",
@@ -2321,7 +2687,7 @@
       "type": "article",
       "journal": "European Journal of Nuclear Medicine and Molecular Imaging",
       "url": "https://doi.org/10.1007/s00259-025-07743-9",
-      "open_access_url": "",
+      "open_access_url": "https://pubmed.ncbi.nlm.nih.gov/41540243",
       "authors": [
         {
           "name": "Greet Vanderlinden",
@@ -2469,7 +2835,7 @@
       "type": "article",
       "journal": "Neuroscience Applied",
       "url": "https://doi.org/10.1016/j.nsa.2025.106229",
-      "open_access_url": "https://doi.org/10.1016/j.nsa.2025.106229",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S277240852500821X/pdf",
       "authors": [
         {
           "name": "Nathalie Denayer",
@@ -5393,7 +5759,7 @@
     {
       "openalex": "W4408230630",
       "doi": "10.1136/jnnp-2024-335169",
-      "title": "Neural correlates of memory deficits in premanifestC9orf72-repeat expansions",
+      "title": "Neural correlates of memory deficits in premanifest C9orf72-repeat expansions",
       "year": 2025,
       "date": "2025-03-06",
       "type": "article",
@@ -8329,7 +8695,7 @@
       "type": "article",
       "journal": "Neuroscience Applied",
       "url": "https://doi.org/10.1016/j.nsa.2024.104450",
-      "open_access_url": "https://doi.org/10.1016/j.nsa.2024.104450",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2772408524005155/pdf",
       "authors": [
         {
           "name": "Maarten Laroy",
@@ -8807,7 +9173,7 @@
       "type": "article",
       "journal": "Acta Psychiatrica Scandinavica",
       "url": "https://doi.org/10.1111/acps.13637",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/acps.13637",
+      "open_access_url": "https://lirias.kuleuven.be/retrieve/8ca94cb0-1a68-45e2-9f73-a10d416c773c",
       "authors": [
         {
           "name": "Chelsea Verledens",
@@ -10471,7 +10837,7 @@
       "type": "article",
       "journal": "Bipolar Disorders",
       "url": "https://doi.org/10.1111/bdi.13292",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bdi.13292",
+      "open_access_url": "",
       "authors": [
         {
           "name": "Hanna Tu",
@@ -10523,7 +10889,7 @@
       "type": "article",
       "journal": "Annals of Neurology",
       "url": "https://doi.org/10.1002/ana.26593",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ana.26593",
+      "open_access_url": "https://lirias.kuleuven.be/retrieve/116e385a-669b-44bd-a09e-dfc171517160",
       "authors": [
         {
           "name": "Laura Michiels",
@@ -11707,7 +12073,7 @@
     {
       "openalex": "W4295815886",
       "doi": "10.1016/j.brs.2022.09.001",
-      "title": "Effectiveness of Electroconvulsive Therapy in Patients Lacking Decision Making Capacity: A Systematic Review and Meta-Analysis",
+      "title": "Effectiveness of electroconvulsive therapy in patients lacking decision making capacity: A systematic review and meta-analysis",
       "year": 2022,
       "date": "2022-09-01",
       "type": "review",
@@ -12155,7 +12521,7 @@
     {
       "openalex": "W4285802970",
       "doi": "10.1093/braincomms/fcac182",
-      "title": "Hierarchical spectral clustering reveals brain size and shape changes in asymptomatic carriers ofC9orf72",
+      "title": "Hierarchical spectral clustering reveals brain size and shape changes in asymptomatic carriers of C9orf72",
       "year": 2022,
       "date": "2022-07-04",
       "type": "article",
@@ -12882,7 +13248,7 @@
           "member": false
         },
         {
-          "name": "E. Bećirović",
+          "name": "Elvir Bećirović",
           "member": false
         },
         {
@@ -15300,7 +15666,7 @@
           "member": false
         },
         {
-          "name": "Frank Schilder",
+          "name": "Frank P.M. Schilder",
           "member": false
         },
         {
@@ -21477,7 +21843,7 @@
       "type": "article",
       "journal": "Bipolar Disorders",
       "url": "https://doi.org/10.1111/bdi.12664",
-      "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6516086",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516086/",
       "authors": [
         {
           "name": "Samuel Sarrazin",
@@ -22456,7 +22822,7 @@
       "open_access_url": "",
       "authors": [
         {
-          "name": "Olivia I. Okereke",
+          "name": "Olivia Ifeoma Okereke",
           "member": false
         },
         {
