@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex (https://openalex.org)",
-  "updated": "2026-12-10T10:40:33.636Z",
+  "updated": "2026-12-10T10:42:19.310Z",
   "works": [
     {
       "openalex": "W7242399948",
@@ -2743,7 +2743,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Charlotte De Rocker",
@@ -2925,7 +2927,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Kristof Vansteelandt",
@@ -4059,7 +4063,9 @@
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
@@ -4249,7 +4255,9 @@
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
@@ -4835,7 +4843,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Julie Goossens",
@@ -5393,7 +5403,9 @@
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
@@ -5467,7 +5479,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Maarten Laroy",
@@ -5873,7 +5887,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Ronald R. Peeters",
@@ -6091,7 +6107,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
@@ -6579,7 +6597,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Julie Goossens",
@@ -7279,7 +7299,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Greet Vanderlinden",
@@ -7891,7 +7913,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Michel J. B. Koole",
@@ -8109,7 +8133,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Michel J. B. Koole",
@@ -9799,7 +9825,9 @@
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Aline Delva",
@@ -10513,7 +10541,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Michel J. B. Koole",
@@ -11095,7 +11125,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
@@ -15895,7 +15927,9 @@
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Filip Bouckaert",
@@ -16277,7 +16311,9 @@
         },
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": false
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
         },
         {
           "name": "Thomas Vande Casteele",
