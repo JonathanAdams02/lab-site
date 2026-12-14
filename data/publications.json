@@ -1,7 +1,187 @@
 {
   "source": "OpenAlex (https://openalex.org)",
-  "updated": "2026-12-10T10:42:19.310Z",
+  "updated": "2026-12-14T20:45:18.872Z",
   "works": [
+    {
+      "openalex": "W7250365053",
+      "doi": "10.2196/94321",
+      "title": "Immersive and Nonimmersive Virtual Reality–Based Social Cognition Assessment in Older Adults With Neurocognitive Disorders: Delphi-Based Expert Consensus Study",
+      "year": 2026,
+      "date": "2026-12-10",
+      "type": "article",
+      "journal": "JMIR Aging",
+      "url": "https://doi.org/10.2196/94321",
+      "open_access_url": "https://doi.org/10.2196/94321",
+      "authors": [
+        {
+          "name": "Valéria Manera",
+          "member": false
+        },
+        {
+          "name": "Auriane Gros",
+          "member": false
+        },
+        {
+          "name": "Alessandra Dodich",
+          "member": false
+        },
+        {
+          "name": "Yasmin Abo Foul",
+          "member": false
+        },
+        {
+          "name": "Ahmad Addoum",
+          "member": false
+        },
+        {
+          "name": "Gilles Allali",
+          "member": false
+        },
+        {
+          "name": "R. Asaad Baksh",
+          "member": false
+        },
+        {
+          "name": "Francesca Baglio",
+          "member": false
+        },
+        {
+          "name": "Valeria Blasi",
+          "member": false
+        },
+        {
+          "name": "Maxime Bertoux",
+          "member": false
+        },
+        {
+          "name": "François Brémond",
+          "member": false
+        },
+        {
+          "name": "Felice Catania",
+          "member": false
+        },
+        {
+          "name": "Johannes C. Michaelian",
+          "member": false
+        },
+        {
+          "name": "Márcia Cristina Nascimento Dourado",
+          "member": false
+        },
+        {
+          "name": "Arnaud Fernandez",
+          "member": false
+        },
+        {
+          "name": "Sara Isernia",
+          "member": false
+        },
+        {
+          "name": "Laurent Lefèbvre",
+          "member": false
+        },
+        {
+          "name": "Fiona Kumfor",
+          "member": false
+        },
+        {
+          "name": "Michelle Kelly",
+          "member": false
+        },
+        {
+          "name": "Sylvia Martin",
+          "member": false
+        },
+        {
+          "name": "Sarah E. MacPherson",
+          "member": false
+        },
+        {
+          "name": "Skye McDonald",
+          "member": false
+        },
+        {
+          "name": "Sara Palermo",
+          "member": false
+        },
+        {
+          "name": "Louise H. Phillips",
+          "member": false
+        },
+        {
+          "name": "Olivier Piguet",
+          "member": false
+        },
+        {
+          "name": "Alexandra Plonka",
+          "member": false
+        },
+        {
+          "name": "Roberto Ravera",
+          "member": false
+        },
+        {
+          "name": "Leonhard Schilbach",
+          "member": false
+        },
+        {
+          "name": "François Quesque",
+          "member": false
+        },
+        {
+          "name": "Andrea Christiane Samson",
+          "member": false
+        },
+        {
+          "name": "Suraj Samtani",
+          "member": false
+        },
+        {
+          "name": "Simone Shamay‐Tsoory",
+          "member": false
+        },
+        {
+          "name": "Joyce Siette",
+          "member": false
+        },
+        {
+          "name": "Fabio Solari",
+          "member": false
+        },
+        {
+          "name": "Marc A. Sollberger",
+          "member": false
+        },
+        {
+          "name": "Lise Eilin Stene",
+          "member": false
+        },
+        {
+          "name": "Susanne Thümmler",
+          "member": false
+        },
+        {
+          "name": "Magda Tsolaki",
+          "member": false
+        },
+        {
+          "name": "Dimitra Tsovaltzi",
+          "member": false
+        },
+        {
+          "name": "Esther van den Berg",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        }
+      ],
+      "author_count": 44
+    },
     {
       "openalex": "W7242399948",
       "doi": "10.1016/j.jad.2026.122826",
@@ -8030,10 +8210,10 @@
       "open_access_url": "https://pubmed.ncbi.nlm.nih.gov/38174402",
       "authors": [
         {
-          "name": "Mertens, Laurent",
+          "name": "Laurent Mertens",
           "member": true,
           "orcid": "0000-0001-5175-2673",
-          "openalex": ""
+          "openalex": "A5075193529"
         },
         {
           "name": "Joost Vennekens",
@@ -17808,7 +17988,7 @@
           "member": false
         },
         {
-          "name": "Adrian P L Smith",
+          "name": "Adrian Smith",
           "member": false
         },
         {
@@ -18875,7 +19055,7 @@
       "type": "article",
       "journal": "Neuropsychobiology",
       "url": "https://doi.org/10.1159/000506133",
-      "open_access_url": "http://hdl.handle.net/2078.1/246177",
+      "open_access_url": "https://repository.ubn.ru.nl//bitstream/handle/2066/218979/218979.pdf",
       "authors": [
         {
           "name": "Jan-Baptist Belge",
@@ -19380,7 +19560,7 @@
           "member": false
         },
         {
-          "name": "Julia Olivia Linke",
+          "name": "Julia Linke",
           "member": false
         },
         {
@@ -19479,7 +19659,7 @@
       "type": "article",
       "journal": "Journal of Affective Disorders",
       "url": "https://doi.org/10.1016/j.jad.2020.01.033",
-      "open_access_url": "http://hdl.handle.net/2078.1/236429",
+      "open_access_url": "https://repository.ubn.ru.nl//bitstream/handle/2066/217426/217426.pdf",
       "authors": [
         {
           "name": "Jan-Baptist Belge",
@@ -19932,7 +20112,7 @@
           "member": false
         },
         {
-          "name": "Adrian P L Smith",
+          "name": "Adrian Smith",
           "member": false
         },
         {
@@ -21470,7 +21650,7 @@
           "member": false
         },
         {
-          "name": "Joris van Roy",
+          "name": "Joris Van Roy",
           "member": false
         },
         {
@@ -21865,54 +22045,6 @@
       "author_count": 6
     },
     {
-      "openalex": "W4239260368",
-      "doi": "10.31234/osf.io/cfkts",
-      "title": "The dynamical signature of anhedonia in Major Depressive Disorder: Positive emotion dynamics, reactivity, and recovery",
-      "year": 2018,
-      "date": "2018-08-22",
-      "type": "preprint",
-      "journal": "PsyArXiv (OSF Preprints)",
-      "url": "https://doi.org/10.31234/osf.io/cfkts",
-      "open_access_url": "https://doi.org/10.31234/osf.io/cfkts",
-      "authors": [
-        {
-          "name": "Vera Ellen Heininga",
-          "member": false
-        },
-        {
-          "name": "Egon Dejonckheere",
-          "member": false
-        },
-        {
-          "name": "Marlies Houben",
-          "member": false
-        },
-        {
-          "name": "Jasmien Obbels",
-          "member": false
-        },
-        {
-          "name": "Pascal A. Sienaert",
-          "member": true,
-          "orcid": "0000-0002-0650-415X",
-          "openalex": "A5085661145"
-        },
-        {
-          "name": "Bart Peter Leroy",
-          "member": false
-        },
-        {
-          "name": "Joris Van Roy",
-          "member": false
-        },
-        {
-          "name": "Peter Kuppens",
-          "member": false
-        }
-      ],
-      "author_count": 8
-    },
-    {
       "openalex": "W2886587789",
       "doi": "10.1097/yct.0000000000000532",
       "title": "The Madness of Fear—A History of Catatonia",
@@ -22067,7 +22199,7 @@
       "type": "article",
       "journal": "Bipolar Disorders",
       "url": "https://doi.org/10.1111/bdi.12664",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516086/",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516086/pdf/nihms970871.pdf",
       "authors": [
         {
           "name": "Samuel Sarrazin",
@@ -22100,7 +22232,7 @@
           "member": false
         },
         {
-          "name": "Julia Olivia Linke",
+          "name": "Julia Linke",
           "member": false
         },
         {
