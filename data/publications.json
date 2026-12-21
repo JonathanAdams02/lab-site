@@ -1,7 +1,67 @@
 {
   "source": "OpenAlex (https://openalex.org)",
-  "updated": "2026-12-14T20:45:18.872Z",
+  "updated": "2026-12-21T11:44:21.236Z",
   "works": [
+    {
+      "openalex": "W7252417496",
+      "doi": "10.64898/2026.12.13.26370367",
+      "title": "NULISA-Based Plasma Proteomic Signatures of Regional Synaptic Loss in Alzheimer’s Disease and Cognitive Decline",
+      "year": 2026,
+      "date": "2026-12-15",
+      "type": "preprint",
+      "journal": "medRxiv",
+      "url": "https://doi.org/10.64898/2026.12.13.26370367",
+      "open_access_url": "https://www.medrxiv.org/content/medrxiv/early/2026/12/15/2026.12.13.26370367.full.pdf",
+      "authors": [
+        {
+          "name": "Soha Alali",
+          "member": false
+        },
+        {
+          "name": "C P Carron",
+          "member": false
+        },
+        {
+          "name": "Amirhossein Ghodrati",
+          "member": false
+        },
+        {
+          "name": "Greet Vanderlinden",
+          "member": false
+        },
+        {
+          "name": "Marie Rüthing",
+          "member": false
+        },
+        {
+          "name": "Gunther Hartmann",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Susanne V. Schmidt",
+          "member": false
+        },
+        {
+          "name": "Koen Van Laere",
+          "member": false
+        },
+        {
+          "name": "Koen Poesen",
+          "member": false
+        }
+      ],
+      "author_count": 11
+    },
     {
       "openalex": "W7250365053",
       "doi": "10.2196/94321",
@@ -216,7 +276,7 @@
           "openalex": "A5085661145"
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -726,7 +786,7 @@
           "member": false
         },
         {
-          "name": "Keith A. Josephs",
+          "name": "Keith Anthony Josephs",
           "member": false
         },
         {
@@ -1045,7 +1105,7 @@
       "year": 2026,
       "date": "2026-09-11",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-026-02184-4",
       "open_access_url": "https://doi.org/10.1186/s13195-026-02184-4",
       "authors": [
@@ -1638,7 +1698,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -1824,11 +1884,11 @@
           "member": false
         },
         {
-          "name": "Claudio L. Bassetti",
+          "name": "Claudio L. A. Bassetti",
           "member": false
         },
         {
-          "name": "Rufus Akinyemi",
+          "name": "Rufus Olusola Akinyemi",
           "member": false
         },
         {
@@ -1930,7 +1990,7 @@
           "member": false
         },
         {
-          "name": "R. Stewart",
+          "name": "Rush T. Stewart",
           "member": false
         },
         {
@@ -2094,7 +2154,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -2645,7 +2705,7 @@
       "year": 2026,
       "date": "2026-02-26",
       "type": "article",
-      "journal": "Neuroimage Reports",
+      "journal": "Neuroimage: Reports",
       "url": "https://doi.org/10.1016/j.ynirp.2026.100331",
       "open_access_url": "https://doi.org/10.1016/j.ynirp.2026.100331",
       "authors": [
@@ -3167,7 +3227,7 @@
       "type": "conference-abstract",
       "journal": "Neuroscience Applied",
       "url": "https://doi.org/10.1016/j.nsa.2025.106288",
-      "open_access_url": "https://doi.org/10.1016/j.nsa.2025.106288",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2772408525008804/pdf",
       "authors": [
         {
           "name": "Annelies Dellink",
@@ -3362,7 +3422,7 @@
           "member": false
         },
         {
-          "name": "Keith A. Josephs",
+          "name": "Keith Anthony Josephs",
           "member": false
         },
         {
@@ -3397,7 +3457,7 @@
       "year": 2025,
       "date": "2025-12-06",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-025-01908-2",
       "open_access_url": "https://doi.org/10.1186/s13195-025-01908-2",
       "authors": [
@@ -3573,7 +3633,7 @@
       "year": 2025,
       "date": "2025-12-01",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz70857_103987",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_103987",
       "authors": [
@@ -3751,7 +3811,7 @@
       "year": 2025,
       "date": "2025-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz70857_101188",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_101188",
       "authors": [
@@ -3787,7 +3847,7 @@
       "year": 2025,
       "date": "2025-12-01",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz70855_103205",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70855_103205",
       "authors": [
@@ -4239,7 +4299,7 @@
       "type": "article",
       "journal": "Neuropsychopharmacology",
       "url": "https://doi.org/10.1038/s41386-025-02229-6",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823573/",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823573/pdf/41386_2025_Article_2229.pdf",
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
@@ -4663,7 +4723,7 @@
       "year": 2025,
       "date": "2025-07-01",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.70483",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.70483",
       "authors": [
@@ -5637,9 +5697,9 @@
       "year": 2025,
       "date": "2025-04-08",
       "type": "article",
-      "journal": "Biological Psychiatry Cognitive Neuroscience and Neuroimaging",
+      "journal": "Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
       "url": "https://doi.org/10.1016/j.bpsc.2025.03.013",
-      "open_access_url": "",
+      "open_access_url": "https://www.sciencedirect.com/science/article/am/pii/S2451902225001260",
       "authors": [
         {
           "name": "Akihiro Takamiya",
@@ -5779,7 +5839,7 @@
       "year": 2025,
       "date": "2025-04-05",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-025-01710-0",
       "open_access_url": "https://alzres.biomedcentral.com/counter/pdf/10.1186/s13195-025-01710-0",
       "authors": [
@@ -5868,7 +5928,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -6121,7 +6181,7 @@
       "year": 2025,
       "date": "2025-02-27",
       "type": "article",
-      "journal": "The American Journal of Geriatric Psychiatry Open Science Education and Practice",
+      "journal": "The American Journal of Geriatric Psychiatry: Open Science, Education, and Practice",
       "url": "https://doi.org/10.1016/j.osep.2025.02.001",
       "open_access_url": "https://www.oseponline.org/article/S2950-3868(25)00005-X/pdf",
       "authors": [
@@ -6573,7 +6633,7 @@
       "year": 2024,
       "date": "2024-12-28",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.14412",
       "open_access_url": "https://doi.org/10.1002/alz.14412",
       "authors": [
@@ -6691,7 +6751,7 @@
       "year": 2024,
       "date": "2024-12-01",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.086519",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.086519",
       "authors": [
@@ -6751,7 +6811,7 @@
       "year": 2024,
       "date": "2024-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.090738",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.090738",
       "authors": [
@@ -6831,7 +6891,7 @@
       "year": 2024,
       "date": "2024-12-01",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.086811",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.086811",
       "authors": [
@@ -6920,7 +6980,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -7011,7 +7071,7 @@
     {
       "openalex": "W4403715655",
       "doi": "10.1111/ene.16446",
-      "title": "Pharmacotherapy for behavioural manifestations in frontotemporal dementia: An expert consensus from the European Reference Network for Rare Neurological Diseases ( ERN ‐ RND )",
+      "title": "Pharmacotherapy for behavioural manifestations in frontotemporal dementia: An expert consensus from the European Reference Network for Rare Neurological Diseases (ERN‐RND)",
       "year": 2024,
       "date": "2024-10-24",
       "type": "article",
@@ -7050,11 +7110,11 @@
           "member": false
         },
         {
-          "name": "Lena E. Hjermind",
+          "name": "Lena Elisabeth Hjermind",
           "member": false
         },
         {
-          "name": "L. Krajčovičová",
+          "name": "Lenka Krajcovicova",
           "member": false
         },
         {
@@ -7603,7 +7663,7 @@
       "year": 2024,
       "date": "2024-07-10",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.14076",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.14076",
       "authors": [
@@ -7820,7 +7880,7 @@
           "openalex": "A5009995930"
         },
         {
-          "name": "Laura H. Jacobson",
+          "name": "Laura Helen Jacobson",
           "member": false
         },
         {
@@ -8046,7 +8106,7 @@
       "title": "The Syndrome of Irreversible Lithium-Effectuated Neurotoxicity: A Scoping Review",
       "year": 2024,
       "date": "2024-05-02",
-      "type": "review",
+      "type": "article",
       "journal": "ALPHA PSYCHIATRY",
       "url": "https://doi.org/10.5152/alphapsychiatry.2024.231460",
       "open_access_url": "https://doi.org/10.5152/alphapsychiatry.2024.231460",
@@ -8807,7 +8867,7 @@
       "type": "article",
       "journal": "Neuroscience Applied",
       "url": "https://doi.org/10.1016/j.nsa.2024.104578",
-      "open_access_url": "https://doi.org/10.1016/j.nsa.2024.104578",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2772408524006434/pdf",
       "authors": [
         {
           "name": "Liselotte Gezels",
@@ -8849,6 +8909,44 @@
         }
       ],
       "author_count": 9
+    },
+    {
+      "openalex": "W4415798995",
+      "doi": "10.52202/079017-0161",
+      "title": "FindingEmo: An Image Dataset for Emotion Recognition in the Wild",
+      "year": 2024,
+      "date": "2024-01-01",
+      "type": "conference-paper",
+      "journal": "neural information processing systems",
+      "url": "https://doi.org/10.52202/079017-0161",
+      "open_access_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/08a7229eaba3b35cd8f933ac678f2096-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "authors": [
+        {
+          "name": "Laurent Mertens",
+          "member": true,
+          "orcid": "0000-0001-5175-2673",
+          "openalex": "A5075193529"
+        },
+        {
+          "name": "Elahe’ Yargholi",
+          "member": false
+        },
+        {
+          "name": "Hans Op de Beeck",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        },
+        {
+          "name": "Joost Vennekens",
+          "member": false
+        }
+      ],
+      "author_count": 5
     },
     {
       "openalex": "W4405660439",
@@ -9211,7 +9309,7 @@
       "year": 2023,
       "date": "2023-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.076181",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.076181",
       "authors": [
@@ -9295,7 +9393,7 @@
       "year": 2023,
       "date": "2023-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.078916",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.078916",
       "authors": [
@@ -10148,7 +10246,7 @@
           "member": false
         },
         {
-          "name": "Willem B. Bruin",
+          "name": "Willem Benjamin Bruin",
           "member": false
         },
         {
@@ -10363,7 +10461,7 @@
       "year": 2023,
       "date": "2023-06-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.063090",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.063090",
       "authors": [
@@ -10459,7 +10557,7 @@
       "year": 2023,
       "date": "2023-06-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.062216",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.062216",
       "authors": [
@@ -10851,7 +10949,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.12945",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.12945",
       "authors": [
@@ -11109,7 +11207,7 @@
       "type": "article",
       "journal": "Journal of Affective Disorders",
       "url": "https://doi.org/10.1016/j.jad.2022.12.144",
-      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S0165032722015075",
+      "open_access_url": "https://pure.amsterdamumc.nl/en/publications/eb945ff9-fb18-493c-ace6-35cacb36499d",
       "authors": [
         {
           "name": "Machteld A.J.T. Blanken",
@@ -11176,7 +11274,7 @@
           "member": false
         },
         {
-          "name": "L.M. Frid",
+          "name": "Leila Marie Frid",
           "member": false
         },
         {
@@ -11192,11 +11290,11 @@
           "member": false
         },
         {
-          "name": "A. Jørgensen",
+          "name": "Anders Jørgensen",
           "member": false
         },
         {
-          "name": "Tom G. Bolwig",
+          "name": "Tom Gert Bolwig",
           "member": false
         },
         {
@@ -11289,7 +11387,7 @@
       "type": "article",
       "journal": "Neuroscience Applied",
       "url": "https://doi.org/10.1016/j.nsa.2023.102932",
-      "open_access_url": "https://doi.org/10.1016/j.nsa.2023.102932",
+      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2772408523019142/pdf",
       "authors": [
         {
           "name": "Akihiro Takamiya",
@@ -11903,7 +12001,7 @@
       "year": 2022,
       "date": "2022-10-09",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.12798",
       "open_access_url": "https://doi.org/10.1002/alz.12798",
       "authors": [
@@ -12598,7 +12696,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -13652,7 +13750,7 @@
           "member": false
         },
         {
-          "name": "Ludo Van Den Bosch",
+          "name": "Ludo VAN DEN BOSCH",
           "member": false
         },
         {
@@ -13855,7 +13953,7 @@
       "year": 2022,
       "date": "2022-01-21",
       "type": "article",
-      "journal": "Psychiatry Research Neuroimaging",
+      "journal": "Psychiatry Research: Neuroimaging",
       "url": "https://doi.org/10.1016/j.pscychresns.2022.111443",
       "open_access_url": "https://lirias.kuleuven.be/retrieve/243a9902-eefe-4598-9aff-9984dfbe5f50",
       "authors": [
@@ -13925,7 +14023,7 @@
       "type": "article",
       "journal": "Journal of Cerebral Blood Flow & Metabolism",
       "url": "https://doi.org/10.1177/0271678x221076023",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207493/",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9207493/pdf/10.1177_0271678X221076023.pdf",
       "authors": [
         {
           "name": "Nathalie Mertens",
@@ -14149,7 +14247,7 @@
       "year": 2021,
       "date": "2021-12-02",
       "type": "article",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.12475",
       "open_access_url": "https://lirias.kuleuven.be/handle/20.500.12942/689293",
       "authors": [
@@ -14281,7 +14379,7 @@
       "year": 2021,
       "date": "2021-11-16",
       "type": "article",
-      "journal": "Brain Behavior & Immunity - Health",
+      "journal": "Brain, Behavior, & Immunity - Health",
       "url": "https://doi.org/10.1016/j.bbih.2021.100389",
       "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2666354621001927/pdf",
       "authors": [
@@ -14566,7 +14664,7 @@
           "member": false
         },
         {
-          "name": "Willem B. Bruin",
+          "name": "Willem Benjamin Bruin",
           "member": false
         },
         {
@@ -15181,7 +15279,7 @@
       "year": 2021,
       "date": "2021-07-31",
       "type": "article",
-      "journal": "Psychiatry Research Neuroimaging",
+      "journal": "Psychiatry Research: Neuroimaging",
       "url": "https://doi.org/10.1016/j.pscychresns.2021.111341",
       "open_access_url": "https://lirias.kuleuven.be/retrieve/97c0b4c2-6293-477c-af9b-6da9116265f1",
       "authors": [
@@ -15258,7 +15356,7 @@
       "open_access_url": "https://academic.oup.com/brain/article-pdf/144/9/e75/40880414/awab276.pdf",
       "authors": [
         {
-          "name": "María A. Bobes",
+          "name": "María Antonieta Bobes",
           "member": false
         },
         {
@@ -15298,7 +15396,7 @@
           "member": false
         },
         {
-          "name": "Willem B. Bruin",
+          "name": "Willem Benjamin Bruin",
           "member": false
         },
         {
@@ -15514,7 +15612,7 @@
           "member": false
         },
         {
-          "name": "Bernhard T. Baune",
+          "name": "Bernhard Theodor Baune",
           "member": false
         },
         {
@@ -15937,7 +16035,7 @@
       "type": "article",
       "journal": "Journal of Affective Disorders",
       "url": "https://doi.org/10.1016/j.jad.2021.04.069",
-      "open_access_url": "https://www.sciencedirect.com/science/article/pii/S0165032721004018",
+      "open_access_url": "http://hdl.handle.net/2078.1/261287",
       "authors": [
         {
           "name": "Jan-Baptist Belge",
@@ -16297,7 +16395,7 @@
       "year": 2021,
       "date": "2021-03-30",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-021-00806-7",
       "open_access_url": "https://alzres.biomedcentral.com/track/pdf/10.1186/s13195-021-00806-7",
       "authors": [
@@ -16869,7 +16967,7 @@
       "year": 2020,
       "date": "2020-12-28",
       "type": "article",
-      "journal": "NeuroImage Clinical",
+      "journal": "NeuroImage: Clinical",
       "url": "https://doi.org/10.1016/j.nicl.2020.102540",
       "open_access_url": "https://doi.org/10.1016/j.nicl.2020.102540",
       "authors": [
@@ -17010,7 +17108,7 @@
           "member": false
         },
         {
-          "name": "Ione Woollacott",
+          "name": "Ione O.C. Woollacott",
           "member": false
         },
         {
@@ -17085,7 +17183,7 @@
       "year": 2020,
       "date": "2020-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.042460",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.042460",
       "authors": [
@@ -17153,7 +17251,7 @@
       "year": 2020,
       "date": "2020-12-01",
       "type": "conference-abstract",
-      "journal": "Alzheimer s & Dementia",
+      "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.041564",
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.041564",
       "authors": [
@@ -17215,7 +17313,7 @@
       "year": 2020,
       "date": "2020-11-10",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-020-00715-1",
       "open_access_url": "https://alzres.biomedcentral.com/track/pdf/10.1186/s13195-020-00715-1",
       "authors": [
@@ -17736,7 +17834,7 @@
           "member": false
         },
         {
-          "name": "Ione Woollacott",
+          "name": "Ione O.C. Woollacott",
           "member": false
         },
         {
@@ -17964,7 +18062,7 @@
           "member": false
         },
         {
-          "name": "Thomas G. Beach",
+          "name": "Thomas Gerald Beach",
           "member": false
         },
         {
@@ -18093,7 +18191,7 @@
       "year": 2020,
       "date": "2020-07-22",
       "type": "review",
-      "journal": "Disability and Rehabilitation Assistive Technology",
+      "journal": "Disability and Rehabilitation: Assistive Technology",
       "url": "https://doi.org/10.1080/17483107.2020.1785566",
       "open_access_url": "",
       "authors": [
@@ -19204,7 +19302,7 @@
           "member": false
         },
         {
-          "name": "Tom G. Bolwig",
+          "name": "Tom Gert Bolwig",
           "member": false
         },
         {
@@ -20088,7 +20186,7 @@
           "member": false
         },
         {
-          "name": "Thomas G. Beach",
+          "name": "Thomas Gerald Beach",
           "member": false
         },
         {
@@ -20691,7 +20789,7 @@
       "type": "article",
       "journal": "Human Brain Mapping",
       "url": "https://doi.org/10.1002/hbm.24753",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6865635/",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6865635/pdf/HBM-40-4994.pdf",
       "authors": [
         {
           "name": "Jeroen Blommaert",
@@ -20879,7 +20977,7 @@
       "year": 2019,
       "date": "2019-07-29",
       "type": "article",
-      "journal": "Psychiatry Research Neuroimaging",
+      "journal": "Psychiatry Research: Neuroimaging",
       "url": "https://doi.org/10.1016/j.pscychresns.2019.07.006",
       "open_access_url": "",
       "authors": [
@@ -21110,7 +21208,7 @@
           "member": false
         },
         {
-          "name": "Tom G. Bolwig",
+          "name": "Tom Gert Bolwig",
           "member": false
         },
         {
@@ -21563,7 +21661,7 @@
       "type": "article",
       "journal": "BMJ Case Reports",
       "url": "https://doi.org/10.1136/bcr-2017-224017",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424181/",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424181/pdf/bcr-2017-224017.pdf",
       "authors": [
         {
           "name": "Anouchka Franssen",
@@ -21855,7 +21953,7 @@
       "year": 2019,
       "date": "2019-01-01",
       "type": "article",
-      "journal": "NeuroImage Clinical",
+      "journal": "NeuroImage: Clinical",
       "url": "https://doi.org/10.1016/j.nicl.2019.101770",
       "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2213158219301202/pdf",
       "authors": [
@@ -21923,7 +22021,7 @@
       "type": "book-chapter",
       "journal": "Handbook of clinical neurology",
       "url": "https://doi.org/10.1016/b978-0-444-64012-3.00025-3",
-      "open_access_url": "https://www.sciencedirect.com/science/article/pii/B9780444640123000253",
+      "open_access_url": "https://cris.maastrichtuniversity.nl/en/publications/31b41704-eb49-44d2-830c-819e834a5637",
       "authors": [
         {
           "name": "Pascal A. Sienaert",
@@ -22433,7 +22531,7 @@
     {
       "openalex": "W2850962853",
       "doi": "10.1002/gps.4895",
-      "title": "Cognitive functioning and quality of life: Diverging views of older adults with A lzheimer and professional care staff",
+      "title": "Cognitive functioning and quality of life: Diverging views of older adults with Alzheimer and professional care staff",
       "year": 2018,
       "date": "2018-06-04",
       "type": "article",
@@ -23182,7 +23280,7 @@
           "member": false
         },
         {
-          "name": "Rob Kok",
+          "name": "Rob M. Kok",
           "member": false
         },
         {
@@ -23543,7 +23641,7 @@
       "year": 2018,
       "date": "2018-01-22",
       "type": "article",
-      "journal": "Alzheimer s Research & Therapy",
+      "journal": "Alzheimer's Research & Therapy",
       "url": "https://doi.org/10.1186/s13195-017-0334-y",
       "open_access_url": "https://alzres.biomedcentral.com/track/pdf/10.1186/s13195-017-0334-y",
       "authors": [
