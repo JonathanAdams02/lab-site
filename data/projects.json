@@ -4,7 +4,7 @@
     "name": "Neuropsychiatry",
     "uuid": "66b08b71-ed04-461b-bcd2-e35523a1b624"
   },
-  "updated": "2026-12-07T16:11:13.686Z",
+  "updated": "2026-12-21T12:17:28.833Z",
   "projects": [
     {
       "uuid": "abd15368-c687-4da1-9ab3-0f82d9411f39",
@@ -2392,12 +2392,35 @@
       ]
     },
     {
+      "uuid": "e3b282f9-fd12-4cb0-af36-f6fbb2bdb20b",
+      "title": "The Psychology and Neurobiology of Late Onset Psychosis",
+      "acronym": "",
+      "abstract": "Summary\n\nTitle: The psychology and neurobiology of late onset psychosis\n\nPhD student: Lies Van Assche\n\nPromotors: Prof. Dr. Mathieu Vandenbulcke, Prof. Dr. Patrick Luyten\n\nThe first onset of psychosis in late life is a highly incapacitating syndrome which is more common than previously assumed, presenting in approximately 10-62% of nursing home residents, 5-15% of elderly psychiatric inpatients and 27% of psychiatric outpatients. Yet the etiological mechanisms triggering its onset are still unclear.\n\n     Research in early adulthood suggests that mentalizing difficulties, possibly related to childhood adversity and insecure attachment patterns, as well as cognitive deficits and neurodevelopmental alterations are risk factors to psychosis. Similarly, mild cognitive dysfunction and abnormal brain aging have been associated with late onset psychosis. However, little is known about the involvement of childhood adversity and attachment. We hypothesize that pre-existing vulnerability related to childhood adversity as well as accelerated brain aging and associated cognitive impairment interactively contribute to late onset psychosis.\n\n     First, to gain insight in attachment patterns in non-psychotic elderly persons, we conducted a systematic review on attachment and aging which pointed to a deleterious effect of attachment insecurity on psychological wellbeing. In line with these findings, our empirical research showed more anxiety and depression in community dwelling older adults (n&#61;81) with higher levels of attachment insecurity. Consistent with our general hypothesis, older adults with very-late-onset schizophrenia-like psychosis (VLOSLP, n&#61;49), defined as a first incidence of psychosis after the age of 60 years and in the absence of a neurological or a major affective disorder, reported more childhood trauma and exhibited reduced mentalizing skills compared with healthy controls (n&#61;49) who were matched for age, gender and education. Still, individuals with VLOSLP did not show higher levels of attachment insecurity than controls.\n\n     Second, we studied cognitive and neurobiological changes in VLOSLP. A systematic review revealed a specific set of deficiencies pertaining to the domains of attention, executive function, processing speed, (working) memory and to a lesser degree mentalizing. Neurobiological underpinnings consisted of white matter pathology, an increased ventricle-to-brain ratio, and atrophy or hypo-metabolism in the frontal, subcortical and temporal brain areas. The cognitive profiles of our VLOSLP cohort were largely consistent with the findings of the systematic review. In addition, the profiles in our cohort showed a surprising overlap with those in neurodegenerative conditions with concomitant psychosis. Specifically, we compared individuals with VLOSLP (n&#61;57), dementia with Lewy Bodies (DLB; n&#61;49) and Alzheimer’s type dementia with psychosis (AD&#43;P; n&#61;35) who were matched for general level of cognitive function and found that they were equally impaired on processing speed, attention and executive function, whereas individuals with AD&#43;P experienced relatively more consolidation difficulties and patients with DLB exhibited greater visuoconstructive deficits. Finally, we studied whether lower hippocampal volumes constitute a vulnerability marker to late onset psychopathology and are related to memory dysfunction. We found hippocampal volume reductions in VLOSLP (n&#61;36) and late onset depression (LOD, n&#61;34) and these were indeed associated with memory dysfunction, whereas such an association did not exist in age and gender matched healthy controls who generally had larger hippocampal volumes (n&#61;36). This suggests that there is a threshold effect for the impact of hippocampal volume reduction on memory function.\n\n     In summary, late onset psychosis is a heterogeneous condition in which pre-existing vulnerability related to childhood adversity and accelerated, possibly stress-related neurobiological alterations likely interact leading to the first incidence of psychosis only later in life in individuals who had earlier attained an adequate level of professional and personal functioning.",
+      "start": "2010-10-01",
+      "end": "2018-11-13",
+      "funding": [
+        {
+          "code": "Own budget, for example: patrimony, inscription fees, gifts",
+          "funders": []
+        }
+      ],
+      "participants": [],
+      "url": "",
+      "fris_id": "51476263",
+      "fris_uri": "",
+      "identifiers": [],
+      "keywords": [
+        "psychosis",
+        "old age"
+      ]
+    },
+    {
       "uuid": "c7adcf29-8ea3-4aaa-beba-5ac9eaae79f9",
       "title": "Investigating the visual processing of biological agents: a comparison between humans and non-human primates using fMRI.",
       "acronym": "",
       "abstract": "Visual object recognition has a long standing tradition in monkey electrophysiology and human imaging. While most of this research has been carried out using manmade inanimate objects, one very important category in everyday life, the human body, has been widely neglected. In the proposed project, we will not only investigate the processing of the body form as such, but also the concept of biological agents, namely the combination of body-shape and body-movement. In a set of fMRI experiments scanning humans and awake behaving monkeys using similar designs, we intend to investigate three main objectives: a) arrive at a more precise description of body areas in the human and monkey brain, using identical stimulus sets for their localization. b) identify the areas that are involved in the integration of form and motion during action processing in the monkey. and c) investigate the extend to which human and monkey occipito-temporal, parietal and premotor areas are sensitive to the specific kinematic constraints of their bodies. These experiments will provide us with the unique opportunity to directly compare the processing of biological agents in humans and monkeys and to link electrophysiological findings from action observation with human imaging.",
-      "start": "2010-10-01",
-      "end": "2016-06-30",
+      "start": "2010-09-30",
+      "end": "2016-06-29",
       "funding": [
         {
           "code": "FWO fellowships",
@@ -2424,29 +2447,6 @@
         "Agency",
         "Action observation",
         "Monkey"
-      ]
-    },
-    {
-      "uuid": "e3b282f9-fd12-4cb0-af36-f6fbb2bdb20b",
-      "title": "The Psychology and Neurobiology of Late Onset Psychosis",
-      "acronym": "",
-      "abstract": "Summary\n\nTitle: The psychology and neurobiology of late onset psychosis\n\nPhD student: Lies Van Assche\n\nPromotors: Prof. Dr. Mathieu Vandenbulcke, Prof. Dr. Patrick Luyten\n\nThe first onset of psychosis in late life is a highly incapacitating syndrome which is more common than previously assumed, presenting in approximately 10-62% of nursing home residents, 5-15% of elderly psychiatric inpatients and 27% of psychiatric outpatients. Yet the etiological mechanisms triggering its onset are still unclear.\n\n     Research in early adulthood suggests that mentalizing difficulties, possibly related to childhood adversity and insecure attachment patterns, as well as cognitive deficits and neurodevelopmental alterations are risk factors to psychosis. Similarly, mild cognitive dysfunction and abnormal brain aging have been associated with late onset psychosis. However, little is known about the involvement of childhood adversity and attachment. We hypothesize that pre-existing vulnerability related to childhood adversity as well as accelerated brain aging and associated cognitive impairment interactively contribute to late onset psychosis.\n\n     First, to gain insight in attachment patterns in non-psychotic elderly persons, we conducted a systematic review on attachment and aging which pointed to a deleterious effect of attachment insecurity on psychological wellbeing. In line with these findings, our empirical research showed more anxiety and depression in community dwelling older adults (n&#61;81) with higher levels of attachment insecurity. Consistent with our general hypothesis, older adults with very-late-onset schizophrenia-like psychosis (VLOSLP, n&#61;49), defined as a first incidence of psychosis after the age of 60 years and in the absence of a neurological or a major affective disorder, reported more childhood trauma and exhibited reduced mentalizing skills compared with healthy controls (n&#61;49) who were matched for age, gender and education. Still, individuals with VLOSLP did not show higher levels of attachment insecurity than controls.\n\n     Second, we studied cognitive and neurobiological changes in VLOSLP. A systematic review revealed a specific set of deficiencies pertaining to the domains of attention, executive function, processing speed, (working) memory and to a lesser degree mentalizing. Neurobiological underpinnings consisted of white matter pathology, an increased ventricle-to-brain ratio, and atrophy or hypo-metabolism in the frontal, subcortical and temporal brain areas. The cognitive profiles of our VLOSLP cohort were largely consistent with the findings of the systematic review. In addition, the profiles in our cohort showed a surprising overlap with those in neurodegenerative conditions with concomitant psychosis. Specifically, we compared individuals with VLOSLP (n&#61;57), dementia with Lewy Bodies (DLB; n&#61;49) and Alzheimer’s type dementia with psychosis (AD&#43;P; n&#61;35) who were matched for general level of cognitive function and found that they were equally impaired on processing speed, attention and executive function, whereas individuals with AD&#43;P experienced relatively more consolidation difficulties and patients with DLB exhibited greater visuoconstructive deficits. Finally, we studied whether lower hippocampal volumes constitute a vulnerability marker to late onset psychopathology and are related to memory dysfunction. We found hippocampal volume reductions in VLOSLP (n&#61;36) and late onset depression (LOD, n&#61;34) and these were indeed associated with memory dysfunction, whereas such an association did not exist in age and gender matched healthy controls who generally had larger hippocampal volumes (n&#61;36). This suggests that there is a threshold effect for the impact of hippocampal volume reduction on memory function.\n\n     In summary, late onset psychosis is a heterogeneous condition in which pre-existing vulnerability related to childhood adversity and accelerated, possibly stress-related neurobiological alterations likely interact leading to the first incidence of psychosis only later in life in individuals who had earlier attained an adequate level of professional and personal functioning.",
-      "start": "2010-10-01",
-      "end": "2018-11-13",
-      "funding": [
-        {
-          "code": "Own budget, for example: patrimony, inscription fees, gifts",
-          "funders": []
-        }
-      ],
-      "participants": [],
-      "url": "",
-      "fris_id": "51476263",
-      "fris_uri": "",
-      "identifiers": [],
-      "keywords": [
-        "psychosis",
-        "old age"
       ]
     }
   ]
