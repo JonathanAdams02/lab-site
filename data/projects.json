@@ -4,7 +4,7 @@
     "name": "Neuropsychiatry",
     "uuid": "66b08b71-ed04-461b-bcd2-e35523a1b624"
   },
-  "updated": "2026-12-21T12:17:28.833Z",
+  "updated": "2026-12-28T13:39:34.378Z",
   "projects": [
     {
       "uuid": "abd15368-c687-4da1-9ab3-0f82d9411f39",
@@ -61,6 +61,29 @@
         "artificial intelligence",
         "neuropsychiatry",
         "aging"
+      ]
+    },
+    {
+      "uuid": "dd25f5c3-6047-4f94-826e-68c199228efa",
+      "title": "Ultrahigh resolution PET in healthy aging and primary cognitive neurodegeneration with focus on brain stem nuclei and the limbic system",
+      "acronym": "",
+      "abstract": "Positron Emission Tomography (PET) has been instrumental in understanding the neurobiology of dementia, supporting early and differential diagnosis, as well as advancing drug development. A novel ultrahigh-resolution (UHR, <1.5 mm) NeuroEXPLORER PET system is operational in Leuven and is the first of its kind in Europe, enabling molecular PET imaging of the human brain with unprecedented detail. This system will be used to examine the limbic Papez circuit (including hippocampal subfields, mammillary bodies, anterior thalamus and amygdala) and the locus coeruleus (LC), as important components involved in cognition and emotion processing, in individuals with amnestic mild cognitive impairment (aMCI) and Alzheimer's disease (AD). Aims: The main objectives of the project are to use UHR PET imaging to detect, quantify, and relate early molecular alterations in the Papez circuit and LC to cognitive decline and behavioral symptoms across the AD continuum. The relationship between tau neurofibrillary tangle deposition in these regions, changes in norepinephrine projections from the LC, and regional glucose metabolism in the LC and Papez circuit will be studied prospectively using a multi-tracer approach, including 18F-MK6240, 18F-FDG, and 11C-MENER (norepinephrine transporter (NET)), in comparison with healthy aging. The main hypothesis is that early tau deposition induces changes in NET availability in the LC and Papez circuit, affecting synaptic activity in the Papez circuit and key neocortical areas. These changes are expected to differ between aMCI and AD, and to be associated with cognitive decline and emotional disturbances, particularly apathy. The project consists of two parallel work packages. WP1 will focus on UHR PET imaging of the Papez circuit and LC in aMCI and AD. WP2 will establish normative quantitative UHR PET brain atlases for the aforementioned tracers in healthy controls. In addition to PET, advanced MRI, including tractography of the fornix and temporo-cingulate bundles, plasma tau-217 (as a marker of amyloid status), and neuropsychological testing will be obtained. Advanced methods for motion correction, non-invasive image-derived carotid input functions, and metabolic functional PET for metabolic connectivity will be applied. Expected outcomes: The project aims to achieve several significant outcomes. First, it will provide high-resolution insights into early molecular changes in key components of the Papez circuit and LC, contributing to a deeper understanding of targetable mechanisms and circuits in dementia. Second, the project is expected to improve the accuracy of early diagnosis and the prediction of cognitive and behavioral outcomes in AD. Third, the creation of high-resolution molecular PET atlases will provide valuable reference tools for future research and clinical applications. The findings may also have broader implications for other dementias and neurodegenerative diseases.",
+      "start": "2026-09-22",
+      "end": "2030-09-22",
+      "funding": [
+        {
+          "code": "Own budget, for example: patrimony, inscription fees, gifts",
+          "funders": []
+        }
+      ],
+      "participants": [],
+      "url": "",
+      "fris_id": "59276189",
+      "fris_uri": "",
+      "identifiers": [],
+      "keywords": [
+        "Medical technologies",
+        "Human health"
       ]
     },
     {
