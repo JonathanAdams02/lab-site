@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex (https://openalex.org)",
-  "updated": "2026-12-21T11:44:21.236Z",
+  "updated": "2026-12-28T12:59:30.151Z",
   "works": [
     {
       "openalex": "W7252417496",
@@ -358,11 +358,11 @@
           "member": false
         },
         {
-          "name": "Giorgio Fumagalli",
+          "name": "Giorgio Giulio Fumagalli",
           "member": false
         },
         {
-          "name": "Agustin Ibanez",
+          "name": "Agustín M. Ibáñez",
           "member": false
         },
         {
@@ -390,7 +390,7 @@
           "member": false
         },
         {
-          "name": "Florentina Morello García",
+          "name": "Florentina Morello‐Garcia",
           "member": false
         },
         {
@@ -1745,7 +1745,7 @@
       "doi": "10.1192/bjo.2026.12040",
       "title": "Sustained mood improvement with laughing gas exposure (SMILE): a randomised, placebo-controlled pilot trial of nitrous oxide for treatment-resistant depression: commentary, Kalmar et al",
       "year": 2026,
-      "date": "2026-07-01",
+      "date": "2026-07-03",
       "type": "article",
       "journal": "BJPsych Open",
       "url": "https://doi.org/10.1192/bjo.2026.12040",
@@ -1970,7 +1970,7 @@
       "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/05A5BACAEB74431332F2752A1D8FA5A1/S0924933826122287a.pdf/div-class-title-definition-of-treatment-resistant-late-life-depression-conclusions-from-a-european-task-force-delphi-process-div.pdf",
       "authors": [
         {
-          "name": "Blanca Moyano",
+          "name": "Beatriz Pozuelo Moyano",
           "member": false
         },
         {
@@ -2947,6 +2947,92 @@
       "author_count": 3
     },
     {
+      "openalex": "W7120042011",
+      "doi": "10.1007/s00415-025-13613-z",
+      "title": "Integrating functional network topology, synaptic density, and tau pathology to predict cognitive decline in amnestic mild cognitive impairment",
+      "year": 2026,
+      "date": "2026-01-10",
+      "type": "article",
+      "journal": "Journal of Neurology",
+      "url": "https://doi.org/10.1007/s00415-025-13613-z",
+      "open_access_url": "https://pubmed.ncbi.nlm.nih.gov/41518411",
+      "authors": [
+        {
+          "name": "Chih-Hao Lien",
+          "member": true,
+          "orcid": "0000-0003-0152-0078",
+          "openalex": "A5004036435"
+        },
+        {
+          "name": "Greet Vanderlinden",
+          "member": false
+        },
+        {
+          "name": "Thomas Vande Casteele",
+          "member": true,
+          "orcid": "0000-0002-1559-4038",
+          "openalex": "A5087545626"
+        },
+        {
+          "name": "Maarten Laroy",
+          "member": true,
+          "orcid": "0000-0003-3673-122X",
+          "openalex": "A5062466055"
+        },
+        {
+          "name": "Margot Georgette Abel Van Cauwenberge",
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
+        },
+        {
+          "name": "Kristof Vansteelandt",
+          "member": false
+        },
+        {
+          "name": "Michel J. B. Koole",
+          "member": false
+        },
+        {
+          "name": "Ronald R. Peeters",
+          "member": false
+        },
+        {
+          "name": "Stefan G. Sunaert",
+          "member": false
+        },
+        {
+          "name": "Filip Bouckaert",
+          "member": true,
+          "orcid": "0000-0003-1323-0991",
+          "openalex": "A5004439858"
+        },
+        {
+          "name": "Louise Emsell",
+          "member": true,
+          "orcid": "0000-0003-0011-4158",
+          "openalex": "A5009995930"
+        },
+        {
+          "name": "Koen Van Laere",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        }
+      ],
+      "author_count": 14
+    },
+    {
       "openalex": "W7118014391",
       "doi": "10.1016/j.nsa.2025.106632",
       "title": "Developing plasma biomarkers of synaptic dysfunction in late life depression",
@@ -3133,92 +3219,6 @@
       "author_count": 12
     },
     {
-      "openalex": "W7120042011",
-      "doi": "10.1007/s00415-025-13613-z",
-      "title": "Integrating functional network topology, synaptic density, and tau pathology to predict cognitive decline in amnestic mild cognitive impairment",
-      "year": 2026,
-      "date": "2026-01-01",
-      "type": "article",
-      "journal": "Journal of Neurology",
-      "url": "https://doi.org/10.1007/s00415-025-13613-z",
-      "open_access_url": "https://pubmed.ncbi.nlm.nih.gov/41518411",
-      "authors": [
-        {
-          "name": "Chih-Hao Lien",
-          "member": true,
-          "orcid": "0000-0003-0152-0078",
-          "openalex": "A5004036435"
-        },
-        {
-          "name": "Greet Vanderlinden",
-          "member": false
-        },
-        {
-          "name": "Thomas Vande Casteele",
-          "member": true,
-          "orcid": "0000-0002-1559-4038",
-          "openalex": "A5087545626"
-        },
-        {
-          "name": "Maarten Laroy",
-          "member": true,
-          "orcid": "0000-0003-3673-122X",
-          "openalex": "A5062466055"
-        },
-        {
-          "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": true,
-          "orcid": "0000-0002-1324-6945",
-          "openalex": "A5015770306"
-        },
-        {
-          "name": "Kristof Vansteelandt",
-          "member": false
-        },
-        {
-          "name": "Michel J. B. Koole",
-          "member": false
-        },
-        {
-          "name": "Ronald R. Peeters",
-          "member": false
-        },
-        {
-          "name": "Stefan G. Sunaert",
-          "member": false
-        },
-        {
-          "name": "Filip Bouckaert",
-          "member": true,
-          "orcid": "0000-0003-1323-0991",
-          "openalex": "A5004439858"
-        },
-        {
-          "name": "Louise Emsell",
-          "member": true,
-          "orcid": "0000-0003-0011-4158",
-          "openalex": "A5009995930"
-        },
-        {
-          "name": "Koen Van Laere",
-          "member": false
-        },
-        {
-          "name": "Jan Van den Stock",
-          "member": true,
-          "orcid": "0000-0001-5756-3195",
-          "openalex": "A5052009397"
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        }
-      ],
-      "author_count": 14
-    },
-    {
       "openalex": "W7117964987",
       "doi": "10.1016/j.nsa.2025.106288",
       "title": "Kynurenic acid enhances prediction of electroconvulsive therapy outcome in depression beyond clinical characteristics",
@@ -3267,6 +3267,308 @@
       "author_count": 8
     },
     {
+      "openalex": "W7117255203",
+      "doi": "10.1002/alz70857_103987",
+      "title": "Genetic and Pathological Characteristics of Frontotemporal Dementia with Right Anterior Temporal Predominance: A Multicenter Retrospective Cohort Study",
+      "year": 2025,
+      "date": "2025-12-25",
+      "type": "article",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz70857_103987",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_103987",
+      "authors": [
+        {
+          "name": "Hülya Ulugut",
+          "member": false
+        },
+        {
+          "name": "Kyan Younes",
+          "member": false
+        },
+        {
+          "name": "Maxime Bertoux",
+          "member": false
+        },
+        {
+          "name": "Maxime Montembeault",
+          "member": false
+        },
+        {
+          "name": "Giorgio Giulio Fumagalli",
+          "member": false
+        },
+        {
+          "name": "Alma Ghirelli",
+          "member": false
+        },
+        {
+          "name": "Edoardo Gioele Spinelli",
+          "member": false
+        },
+        {
+          "name": "Na‐Yeon Jung",
+          "member": false
+        },
+        {
+          "name": "Bedia Samancı",
+          "member": false
+        },
+        {
+          "name": "Ignacio Illán‐Gala",
+          "member": false
+        },
+        {
+          "name": "J. C. Thompson",
+          "member": false
+        },
+        {
+          "name": "Christopher Kobylecki",
+          "member": false
+        },
+        {
+          "name": "Alexander Frizell Santillo",
+          "member": false
+        },
+        {
+          "name": "Elisabet M. Englund",
+          "member": false
+        },
+        {
+          "name": "Maria Landqvist Waldö",
+          "member": false
+        },
+        {
+          "name": "Lina Riedl",
+          "member": false
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Robert Jr Laforce",
+          "member": false
+        },
+        {
+          "name": "Simon Ducharme",
+          "member": false
+        },
+        {
+          "name": "Peter Pressman",
+          "member": false
+        },
+        {
+          "name": "Maria Carmela Tartaglia",
+          "member": false
+        },
+        {
+          "name": "Paulo Caramelli",
+          "member": false
+        },
+        {
+          "name": "Leonardo Cruz de Souza",
+          "member": false
+        },
+        {
+          "name": "Leonel Tadao Takada",
+          "member": false
+        },
+        {
+          "name": "Alexandre Morin",
+          "member": false
+        },
+        {
+          "name": "Matthias Leopold Schroeter",
+          "member": false
+        },
+        {
+          "name": "Eun‐Joo Kim",
+          "member": false
+        },
+        {
+          "name": "So Young Moon",
+          "member": false
+        },
+        {
+          "name": "Federica Agosta",
+          "member": false
+        },
+        {
+          "name": "Elisa Canu",
+          "member": false
+        },
+        {
+          "name": "Massimo Filippi",
+          "member": false
+        },
+        {
+          "name": "Hakan I. Gurvit",
+          "member": false
+        },
+        {
+          "name": "Janine Diehl‐Schmid",
+          "member": false
+        },
+        {
+          "name": "Daniela Galimberti",
+          "member": false
+        },
+        {
+          "name": "Thibaud Lebouvier",
+          "member": false
+        },
+        {
+          "name": "Bruce L. Miller",
+          "member": false
+        },
+        {
+          "name": "Virginia E. Sturm",
+          "member": false
+        },
+        {
+          "name": "Toji Miyagawa",
+          "member": false
+        }
+      ],
+      "author_count": 50
+    },
+    {
+      "openalex": "W7117249154",
+      "doi": "10.1002/alz70857_101188",
+      "title": "Multimodal sensing and machine learning for continuous monitoring of agitation in dementia",
+      "year": 2025,
+      "date": "2025-12-24",
+      "type": "conference-abstract",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz70857_101188",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_101188",
+      "authors": [
+        {
+          "name": "Marta Bono",
+          "member": true,
+          "orcid": "0009-0003-2681-4272",
+          "openalex": "A5029582591"
+        },
+        {
+          "name": "Zhen Liu",
+          "member": false
+        },
+        {
+          "name": "Nick Van Helleputte",
+          "member": false
+        },
+        {
+          "name": "Maarten De Vos",
+          "member": false
+        },
+        {
+          "name": "Maarten J. A. Van Den Bossche",
+          "member": false
+        }
+      ],
+      "author_count": 5
+    },
+    {
+      "openalex": "W7117146329",
+      "doi": "10.1002/alz70855_103205",
+      "title": "Networks of age‐related pathologies and APOE ε4: their role in hippocampal degeneration",
+      "year": 2025,
+      "date": "2025-12-24",
+      "type": "article",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz70855_103205",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70855_103205",
+      "authors": [
+        {
+          "name": "Klara Gawor",
+          "member": false
+        },
+        {
+          "name": "Sam Verrept",
+          "member": false
+        },
+        {
+          "name": "Geethika Arekatla",
+          "member": false
+        },
+        {
+          "name": "David Wouters",
+          "member": false
+        },
+        {
+          "name": "Alicja Ronisz",
+          "member": false
+        },
+        {
+          "name": "Celeste Laureyssen",
+          "member": false
+        },
+        {
+          "name": "Helena Ver Donck",
+          "member": false
+        },
+        {
+          "name": "Bas Lahaije",
+          "member": false
+        },
+        {
+          "name": "Simona Ospitalieri",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Markus Otto",
+          "member": false
+        },
+        {
+          "name": "Christine A. F. Von Arnim",
+          "member": false
+        },
+        {
+          "name": "Estifanos Ghebremedhin",
+          "member": false
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Alejandro Sifrim",
+          "member": false
+        },
+        {
+          "name": "Kristel Sleegers",
+          "member": false
+        },
+        {
+          "name": "Dietmar Rudolf Thal",
+          "member": false
+        },
+        {
+          "name": "Sandra O. Tomé",
+          "member": false
+        }
+      ],
+      "author_count": 18
+    },
+    {
       "openalex": "W4417273442",
       "doi": "10.1038/s43856-025-01252-4",
       "title": "Clinical recognition of frontotemporal dementia with right temporal predominance: a consensus statement from the International Working Group",
@@ -3302,7 +3604,7 @@
           "member": false
         },
         {
-          "name": "Giorgio Fumagalli",
+          "name": "Giorgio Giulio Fumagalli",
           "member": false
         },
         {
@@ -3625,308 +3927,6 @@
         }
       ],
       "author_count": 100
-    },
-    {
-      "openalex": "W7117255203",
-      "doi": "10.1002/alz70857_103987",
-      "title": "Genetic and Pathological Characteristics of Frontotemporal Dementia with Right Anterior Temporal Predominance: A Multicenter Retrospective Cohort Study",
-      "year": 2025,
-      "date": "2025-12-01",
-      "type": "article",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz70857_103987",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_103987",
-      "authors": [
-        {
-          "name": "Hülya Ulugut",
-          "member": false
-        },
-        {
-          "name": "Kyan Younes",
-          "member": false
-        },
-        {
-          "name": "Maxime Bertoux",
-          "member": false
-        },
-        {
-          "name": "Maxime Montembeault",
-          "member": false
-        },
-        {
-          "name": "Giorgio Fumagalli",
-          "member": false
-        },
-        {
-          "name": "Alma Ghirelli",
-          "member": false
-        },
-        {
-          "name": "Edoardo Gioele Spinelli",
-          "member": false
-        },
-        {
-          "name": "Na‐Yeon Jung",
-          "member": false
-        },
-        {
-          "name": "Bedia Samancı",
-          "member": false
-        },
-        {
-          "name": "Ignacio Illán‐Gala",
-          "member": false
-        },
-        {
-          "name": "J. C. Thompson",
-          "member": false
-        },
-        {
-          "name": "Christopher Kobylecki",
-          "member": false
-        },
-        {
-          "name": "Alexander Frizell Santillo",
-          "member": false
-        },
-        {
-          "name": "Elisabet M. Englund",
-          "member": false
-        },
-        {
-          "name": "Maria Landqvist Waldö",
-          "member": false
-        },
-        {
-          "name": "Lina Riedl",
-          "member": false
-        },
-        {
-          "name": "Jan Van den Stock",
-          "member": true,
-          "orcid": "0000-0001-5756-3195",
-          "openalex": "A5052009397"
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Rik R. Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Robert Jr Laforce",
-          "member": false
-        },
-        {
-          "name": "Simon Ducharme",
-          "member": false
-        },
-        {
-          "name": "Peter Pressman",
-          "member": false
-        },
-        {
-          "name": "Maria Carmela Tartaglia",
-          "member": false
-        },
-        {
-          "name": "Paulo Caramelli",
-          "member": false
-        },
-        {
-          "name": "Leonardo Cruz de Souza",
-          "member": false
-        },
-        {
-          "name": "Leonel Tadao Takada",
-          "member": false
-        },
-        {
-          "name": "Alexandre Morin",
-          "member": false
-        },
-        {
-          "name": "Matthias Leopold Schroeter",
-          "member": false
-        },
-        {
-          "name": "Eun‐Joo Kim",
-          "member": false
-        },
-        {
-          "name": "So Young Moon",
-          "member": false
-        },
-        {
-          "name": "Federica Agosta",
-          "member": false
-        },
-        {
-          "name": "Elisa Canu",
-          "member": false
-        },
-        {
-          "name": "Massimo Filippi",
-          "member": false
-        },
-        {
-          "name": "Hakan I. Gurvit",
-          "member": false
-        },
-        {
-          "name": "Janine Diehl‐Schmid",
-          "member": false
-        },
-        {
-          "name": "Daniela Galimberti",
-          "member": false
-        },
-        {
-          "name": "Thibaud Lebouvier",
-          "member": false
-        },
-        {
-          "name": "Bruce L. Miller",
-          "member": false
-        },
-        {
-          "name": "Virginia E. Sturm",
-          "member": false
-        },
-        {
-          "name": "Toji Miyagawa",
-          "member": false
-        }
-      ],
-      "author_count": 50
-    },
-    {
-      "openalex": "W7117249154",
-      "doi": "10.1002/alz70857_101188",
-      "title": "Multimodal sensing and machine learning for continuous monitoring of agitation in dementia",
-      "year": 2025,
-      "date": "2025-12-01",
-      "type": "conference-abstract",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz70857_101188",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70857_101188",
-      "authors": [
-        {
-          "name": "Marta Bono",
-          "member": true,
-          "orcid": "0009-0003-2681-4272",
-          "openalex": "A5029582591"
-        },
-        {
-          "name": "Zhen Liu",
-          "member": false
-        },
-        {
-          "name": "Nick Van Helleputte",
-          "member": false
-        },
-        {
-          "name": "Maarten De Vos",
-          "member": false
-        },
-        {
-          "name": "Maarten J. A. Van Den Bossche",
-          "member": false
-        }
-      ],
-      "author_count": 5
-    },
-    {
-      "openalex": "W7117146329",
-      "doi": "10.1002/alz70855_103205",
-      "title": "Networks of age‐related pathologies and APOE ε4: their role in hippocampal degeneration",
-      "year": 2025,
-      "date": "2025-12-01",
-      "type": "article",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz70855_103205",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz70855_103205",
-      "authors": [
-        {
-          "name": "Klara Gawor",
-          "member": false
-        },
-        {
-          "name": "Sam Verrept",
-          "member": false
-        },
-        {
-          "name": "Geethika Arekatla",
-          "member": false
-        },
-        {
-          "name": "David Wouters",
-          "member": false
-        },
-        {
-          "name": "Alicja Ronisz",
-          "member": false
-        },
-        {
-          "name": "Celeste Laureyssen",
-          "member": false
-        },
-        {
-          "name": "Helena Ver Donck",
-          "member": false
-        },
-        {
-          "name": "Bas Lahaije",
-          "member": false
-        },
-        {
-          "name": "Simona Ospitalieri",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Markus Otto",
-          "member": false
-        },
-        {
-          "name": "Christine A. F. Von Arnim",
-          "member": false
-        },
-        {
-          "name": "Estifanos Ghebremedhin",
-          "member": false
-        },
-        {
-          "name": "Rik R. Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Alejandro Sifrim",
-          "member": false
-        },
-        {
-          "name": "Kristel Sleegers",
-          "member": false
-        },
-        {
-          "name": "Dietmar Rudolf Thal",
-          "member": false
-        },
-        {
-          "name": "Sandra O. Tomé",
-          "member": false
-        }
-      ],
-      "author_count": 18
     },
     {
       "openalex": "W4416428382",
@@ -4299,7 +4299,7 @@
       "type": "article",
       "journal": "Neuropsychopharmacology",
       "url": "https://doi.org/10.1038/s41386-025-02229-6",
-      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823573/pdf/41386_2025_Article_2229.pdf",
+      "open_access_url": "",
       "authors": [
         {
           "name": "Margot Georgette Abel Van Cauwenberge",
@@ -4603,6 +4603,106 @@
       "author_count": 11
     },
     {
+      "openalex": "W4412462109",
+      "doi": "10.1002/alz.70483",
+      "title": "Alzheimer's disease and its co‐pathologies: Implications for hippocampal degeneration, cognitive decline, and the role of APOE ε4",
+      "year": 2025,
+      "date": "2025-07-15",
+      "type": "article",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz.70483",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.70483",
+      "authors": [
+        {
+          "name": "Klara Gawor",
+          "member": false
+        },
+        {
+          "name": "Sam Verrept",
+          "member": false
+        },
+        {
+          "name": "Geethika Arekatla",
+          "member": false
+        },
+        {
+          "name": "David Wouters",
+          "member": false
+        },
+        {
+          "name": "Alicja Ronisz",
+          "member": false
+        },
+        {
+          "name": "Moritz Hecht",
+          "member": false
+        },
+        {
+          "name": "Celeste Laureyssen",
+          "member": false
+        },
+        {
+          "name": "Helena Ver Donck",
+          "member": false
+        },
+        {
+          "name": "Bas Lahaije",
+          "member": false
+        },
+        {
+          "name": "Simona Ospitalieri",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Markus Otto",
+          "member": false
+        },
+        {
+          "name": "Christine A. F. Von Arnim",
+          "member": false
+        },
+        {
+          "name": "Estifanos Ghebremedhin",
+          "member": false
+        },
+        {
+          "name": "Bernard Jimmy Hanseeuw",
+          "member": false
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Matthew B. Blaschko",
+          "member": false
+        },
+        {
+          "name": "Alejandro Sifrim",
+          "member": false
+        },
+        {
+          "name": "Kristel Sleegers",
+          "member": false
+        },
+        {
+          "name": "Dietmar Rudolf Thal",
+          "member": false
+        },
+        {
+          "name": "Sandra O. Tomé",
+          "member": false
+        }
+      ],
+      "author_count": 21
+    },
+    {
       "openalex": "W4412432697",
       "doi": "10.1016/j.jagp.2025.04.036",
       "title": "ENVIRONMENTAL TRIGGERS OF SPECIFIC SUBTYPES OF AGITATION IN PEOPLE WITH DEMENTIA: AN OBSERVATIONAL STUDY.",
@@ -4715,106 +4815,6 @@
         }
       ],
       "author_count": 3
-    },
-    {
-      "openalex": "W4412462109",
-      "doi": "10.1002/alz.70483",
-      "title": "Alzheimer's disease and its co‐pathologies: Implications for hippocampal degeneration, cognitive decline, and the role of APOE ε4",
-      "year": 2025,
-      "date": "2025-07-01",
-      "type": "article",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz.70483",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.70483",
-      "authors": [
-        {
-          "name": "Klara Gawor",
-          "member": false
-        },
-        {
-          "name": "Sam Verrept",
-          "member": false
-        },
-        {
-          "name": "Geethika Arekatla",
-          "member": false
-        },
-        {
-          "name": "David Wouters",
-          "member": false
-        },
-        {
-          "name": "Alicja Ronisz",
-          "member": false
-        },
-        {
-          "name": "Moritz Hecht",
-          "member": false
-        },
-        {
-          "name": "Celeste Laureyssen",
-          "member": false
-        },
-        {
-          "name": "Helena Ver Donck",
-          "member": false
-        },
-        {
-          "name": "Bas Lahaije",
-          "member": false
-        },
-        {
-          "name": "Simona Ospitalieri",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Markus Otto",
-          "member": false
-        },
-        {
-          "name": "Christine A. F. Von Arnim",
-          "member": false
-        },
-        {
-          "name": "Estifanos Ghebremedhin",
-          "member": false
-        },
-        {
-          "name": "Bernard Jimmy Hanseeuw",
-          "member": false
-        },
-        {
-          "name": "Rik R. Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Matthew B. Blaschko",
-          "member": false
-        },
-        {
-          "name": "Alejandro Sifrim",
-          "member": false
-        },
-        {
-          "name": "Kristel Sleegers",
-          "member": false
-        },
-        {
-          "name": "Dietmar Rudolf Thal",
-          "member": false
-        },
-        {
-          "name": "Sandra O. Tomé",
-          "member": false
-        }
-      ],
-      "author_count": 21
     },
     {
       "openalex": "W4412981680",
@@ -5963,13 +5963,91 @@
       "author_count": 16
     },
     {
+      "openalex": "W4408387858",
+      "doi": "10.1093/cercor/bhaf028",
+      "title": "Are resting-state network alterations in late-life depression related to synaptic density? Findings of a combined 11C-UCB-J PET and fMRI study",
+      "year": 2025,
+      "date": "2025-03-06",
+      "type": "article",
+      "journal": "Cerebral Cortex",
+      "url": "https://doi.org/10.1093/cercor/bhaf028",
+      "open_access_url": "",
+      "authors": [
+        {
+          "name": "Chih-Hao Lien",
+          "member": true,
+          "orcid": "0000-0003-0152-0078",
+          "openalex": "A5004036435"
+        },
+        {
+          "name": "Thomas Vande Casteele",
+          "member": true,
+          "orcid": "0000-0002-1559-4038",
+          "openalex": "A5087545626"
+        },
+        {
+          "name": "Maarten Laroy",
+          "member": true,
+          "orcid": "0000-0003-3673-122X",
+          "openalex": "A5062466055"
+        },
+        {
+          "name": "Margot Georgette Abel Van Cauwenberge",
+          "member": true,
+          "orcid": "0000-0002-1324-6945",
+          "openalex": "A5015770306"
+        },
+        {
+          "name": "Ronald R. Peeters",
+          "member": false
+        },
+        {
+          "name": "Stefan G. Sunaert",
+          "member": false
+        },
+        {
+          "name": "Koen Van Laere",
+          "member": false
+        },
+        {
+          "name": "Patrick J. Dupont",
+          "member": false
+        },
+        {
+          "name": "Filip Bouckaert",
+          "member": true,
+          "orcid": "0000-0003-1323-0991",
+          "openalex": "A5004439858"
+        },
+        {
+          "name": "Louise Emsell",
+          "member": true,
+          "orcid": "0000-0003-0011-4158",
+          "openalex": "A5009995930"
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Jan Van den Stock",
+          "member": true,
+          "orcid": "0000-0001-5756-3195",
+          "openalex": "A5052009397"
+        }
+      ],
+      "author_count": 12
+    },
+    {
       "openalex": "W4408230630",
       "doi": "10.1136/jnnp-2024-335169",
       "title": "Neural correlates of memory deficits in premanifest C9orf72-repeat expansions",
       "year": 2025,
       "date": "2025-03-06",
       "type": "article",
-      "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+      "journal": "Journal of Neurology, Neurosurgery & Psychiatry",
       "url": "https://doi.org/10.1136/jnnp-2024-335169",
       "open_access_url": "",
       "authors": [
@@ -6095,84 +6173,6 @@
         }
       ],
       "author_count": 8
-    },
-    {
-      "openalex": "W4408387858",
-      "doi": "10.1093/cercor/bhaf028",
-      "title": "Are resting-state network alterations in late-life depression related to synaptic density? Findings of a combined 11C-UCB-J PET and fMRI study",
-      "year": 2025,
-      "date": "2025-03-01",
-      "type": "article",
-      "journal": "Cerebral Cortex",
-      "url": "https://doi.org/10.1093/cercor/bhaf028",
-      "open_access_url": "",
-      "authors": [
-        {
-          "name": "Chih-Hao Lien",
-          "member": true,
-          "orcid": "0000-0003-0152-0078",
-          "openalex": "A5004036435"
-        },
-        {
-          "name": "Thomas Vande Casteele",
-          "member": true,
-          "orcid": "0000-0002-1559-4038",
-          "openalex": "A5087545626"
-        },
-        {
-          "name": "Maarten Laroy",
-          "member": true,
-          "orcid": "0000-0003-3673-122X",
-          "openalex": "A5062466055"
-        },
-        {
-          "name": "Margot Georgette Abel Van Cauwenberge",
-          "member": true,
-          "orcid": "0000-0002-1324-6945",
-          "openalex": "A5015770306"
-        },
-        {
-          "name": "Ronald R. Peeters",
-          "member": false
-        },
-        {
-          "name": "Stefan G. Sunaert",
-          "member": false
-        },
-        {
-          "name": "Koen Van Laere",
-          "member": false
-        },
-        {
-          "name": "Patrick J. Dupont",
-          "member": false
-        },
-        {
-          "name": "Filip Bouckaert",
-          "member": true,
-          "orcid": "0000-0003-1323-0991",
-          "openalex": "A5004439858"
-        },
-        {
-          "name": "Louise Emsell",
-          "member": true,
-          "orcid": "0000-0003-0011-4158",
-          "openalex": "A5009995930"
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Jan Van den Stock",
-          "member": true,
-          "orcid": "0000-0001-5756-3195",
-          "openalex": "A5052009397"
-        }
-      ],
-      "author_count": 12
     },
     {
       "openalex": "W4408001568",
@@ -6407,6 +6407,50 @@
       "author_count": 14
     },
     {
+      "openalex": "W4406595857",
+      "doi": "10.1111/aos.17369",
+      "title": "Seeing the light: Hyperspectral retinal imaging as a surrogate marker for early stage Alzheimer's disease",
+      "year": 2025,
+      "date": "2025-01-19",
+      "type": "conference-abstract",
+      "journal": "Acta Ophthalmologica",
+      "url": "https://doi.org/10.1111/aos.17369",
+      "open_access_url": "",
+      "authors": [
+        {
+          "name": "Michiel Ghesquiere",
+          "member": false
+        },
+        {
+          "name": "Eirini Christinaki",
+          "member": false
+        },
+        {
+          "name": "Jan Van Eijgen",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Maarten De Vos",
+          "member": false
+        },
+        {
+          "name": "Ingeborg Stalmans",
+          "member": false
+        }
+      ],
+      "author_count": 7
+    },
+    {
       "openalex": "W4407934882",
       "doi": "10.1016/j.brs.2024.12.163",
       "title": "Cortical and subcortical gray matter volume change and cognitive performance after Electroconvulsive Therapy",
@@ -6477,50 +6521,6 @@
         }
       ],
       "author_count": 4
-    },
-    {
-      "openalex": "W4406595857",
-      "doi": "10.1111/aos.17369",
-      "title": "Seeing the light: Hyperspectral retinal imaging as a surrogate marker for early stage Alzheimer's disease",
-      "year": 2025,
-      "date": "2025-01-01",
-      "type": "conference-abstract",
-      "journal": "Acta Ophthalmologica",
-      "url": "https://doi.org/10.1111/aos.17369",
-      "open_access_url": "",
-      "authors": [
-        {
-          "name": "Michiel Ghesquiere",
-          "member": false
-        },
-        {
-          "name": "Eirini Christinaki",
-          "member": false
-        },
-        {
-          "name": "Jan Van Eijgen",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Rik R. Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Maarten De Vos",
-          "member": false
-        },
-        {
-          "name": "Ingeborg Stalmans",
-          "member": false
-        }
-      ],
-      "author_count": 7
     },
     {
       "openalex": "W4407934035",
@@ -7684,7 +7684,7 @@
           "member": false
         },
         {
-          "name": "Giorgio Fumagalli",
+          "name": "Giorgio Giulio Fumagalli",
           "member": false
         },
         {
@@ -8106,7 +8106,7 @@
       "title": "The Syndrome of Irreversible Lithium-Effectuated Neurotoxicity: A Scoping Review",
       "year": 2024,
       "date": "2024-05-02",
-      "type": "article",
+      "type": "review",
       "journal": "ALPHA PSYCHIATRY",
       "url": "https://doi.org/10.5152/alphapsychiatry.2024.231460",
       "open_access_url": "https://doi.org/10.5152/alphapsychiatry.2024.231460",
@@ -8679,7 +8679,7 @@
       "year": 2024,
       "date": "2024-02-05",
       "type": "article",
-      "journal": "Cognitive Affective & Behavioral Neuroscience",
+      "journal": "Cognitive, Affective, & Behavioral Neuroscience",
       "url": "https://doi.org/10.3758/s13415-024-01160-5",
       "open_access_url": "https://link.springer.com/content/pdf/10.3758/s13415-024-01160-5.pdf",
       "authors": [
@@ -9027,6 +9027,130 @@
       "author_count": 5
     },
     {
+      "openalex": "W4390200213",
+      "doi": "10.1002/alz.076181",
+      "title": "The eye as a window to the brain: hyperspectral retinal imaging as a biomarker for Alzheimer’s disease",
+      "year": 2023,
+      "date": "2023-12-25",
+      "type": "conference-abstract",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz.076181",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.076181",
+      "authors": [
+        {
+          "name": "Yasmin Dahdouh-Guebas",
+          "member": false
+        },
+        {
+          "name": "Hana Kulenovic",
+          "member": false
+        },
+        {
+          "name": "Eirini Christinaki",
+          "member": false
+        },
+        {
+          "name": "Jan Van Eijgen",
+          "member": false
+        },
+        {
+          "name": "Sophie Lemmens",
+          "member": false
+        },
+        {
+          "name": "Jenny Ceccarini",
+          "member": false
+        },
+        {
+          "name": "Frédéric Rousseau",
+          "member": false
+        },
+        {
+          "name": "Joost W. H. Schymkowitz",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Wim Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Rik R. Vandenberghe",
+          "member": false
+        },
+        {
+          "name": "Bart De Strooper",
+          "member": false
+        },
+        {
+          "name": "Murali Jayapala",
+          "member": false
+        },
+        {
+          "name": "Matthew B. Blaschko",
+          "member": false
+        },
+        {
+          "name": "Lieve Moons",
+          "member": false
+        },
+        {
+          "name": "Ingeborg Stalmans",
+          "member": false
+        },
+        {
+          "name": "Lies De Groef",
+          "member": false
+        }
+      ],
+      "author_count": 17
+    },
+    {
+      "openalex": "W4390193625",
+      "doi": "10.1002/alz.078916",
+      "title": "Unraveling the relationship between heart rate and agitation in people with dementia",
+      "year": 2023,
+      "date": "2023-12-25",
+      "type": "conference-abstract",
+      "journal": "Alzheimer's & Dementia",
+      "url": "https://doi.org/10.1002/alz.078916",
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.078916",
+      "authors": [
+        {
+          "name": "Hannah Davidoff",
+          "member": false
+        },
+        {
+          "name": "Nick Van Helleputte",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Maarten De Vos",
+          "member": false
+        },
+        {
+          "name": "Chris A. Van Hoof",
+          "member": false
+        },
+        {
+          "name": "Maarten J. A. Van Den Bossche",
+          "member": false
+        }
+      ],
+      "author_count": 6
+    },
+    {
       "openalex": "W4389966382",
       "doi": "10.1093/ijnp/pyad065",
       "title": "Ketamine or ECT? What Have We Learned From the KetECT and ELEKT-D Trials?",
@@ -9301,130 +9425,6 @@
         }
       ],
       "author_count": 9
-    },
-    {
-      "openalex": "W4390200213",
-      "doi": "10.1002/alz.076181",
-      "title": "The eye as a window to the brain: hyperspectral retinal imaging as a biomarker for Alzheimer’s disease",
-      "year": 2023,
-      "date": "2023-12-01",
-      "type": "conference-abstract",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz.076181",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.076181",
-      "authors": [
-        {
-          "name": "Yasmin Dahdouh-Guebas",
-          "member": false
-        },
-        {
-          "name": "Hana Kulenovic",
-          "member": false
-        },
-        {
-          "name": "Eirini Christinaki",
-          "member": false
-        },
-        {
-          "name": "Jan Van Eijgen",
-          "member": false
-        },
-        {
-          "name": "Sophie Lemmens",
-          "member": false
-        },
-        {
-          "name": "Jenny Ceccarini",
-          "member": false
-        },
-        {
-          "name": "Frédéric Rousseau",
-          "member": false
-        },
-        {
-          "name": "Joost W. H. Schymkowitz",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Wim Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Rik R. Vandenberghe",
-          "member": false
-        },
-        {
-          "name": "Bart De Strooper",
-          "member": false
-        },
-        {
-          "name": "Murali Jayapala",
-          "member": false
-        },
-        {
-          "name": "Matthew B. Blaschko",
-          "member": false
-        },
-        {
-          "name": "Lieve Moons",
-          "member": false
-        },
-        {
-          "name": "Ingeborg Stalmans",
-          "member": false
-        },
-        {
-          "name": "Lies De Groef",
-          "member": false
-        }
-      ],
-      "author_count": 17
-    },
-    {
-      "openalex": "W4390193625",
-      "doi": "10.1002/alz.078916",
-      "title": "Unraveling the relationship between heart rate and agitation in people with dementia",
-      "year": 2023,
-      "date": "2023-12-01",
-      "type": "conference-abstract",
-      "journal": "Alzheimer's & Dementia",
-      "url": "https://doi.org/10.1002/alz.078916",
-      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.078916",
-      "authors": [
-        {
-          "name": "Hannah Davidoff",
-          "member": false
-        },
-        {
-          "name": "Nick Van Helleputte",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Maarten De Vos",
-          "member": false
-        },
-        {
-          "name": "Chris A. Van Hoof",
-          "member": false
-        },
-        {
-          "name": "Maarten J. A. Van Den Bossche",
-          "member": false
-        }
-      ],
-      "author_count": 6
     },
     {
       "openalex": "W4388850899",
@@ -9782,8 +9782,10 @@
       "open_access_url": "https://lirias.kuleuven.be/retrieve/3302f0c1-2f80-4b38-a282-901833abbb57",
       "authors": [
         {
-          "name": "Mertens, Laurent",
-          "member": false
+          "name": "Laurent Mertens",
+          "member": true,
+          "orcid": "0000-0001-5175-2673",
+          "openalex": "A5075193529"
         },
         {
           "name": "Elahe’ Yargholi",
@@ -9885,7 +9887,7 @@
       "year": 2023,
       "date": "2023-09-22",
       "type": "conference-paper",
-      "journal": "Lecture notes in computer science",
+      "journal": "Lecture Notes in Computer Science",
       "url": "https://doi.org/10.1007/978-3-031-44207-0_41",
       "open_access_url": "https://lirias.kuleuven.be/retrieve/cf73d93b-191b-4da3-bd62-5690902b0d09",
       "authors": [
@@ -10335,131 +10337,11 @@
       "author_count": 21
     },
     {
-      "openalex": "W4380894211",
-      "doi": "10.1016/j.pnpbp.2023.110809",
-      "title": "Reviewing the neurobiology of electroconvulsive therapy on a micro- meso- and macro-level",
-      "year": 2023,
-      "date": "2023-06-16",
-      "type": "review",
-      "journal": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
-      "url": "https://doi.org/10.1016/j.pnpbp.2023.110809",
-      "open_access_url": "https://repository.ubn.ru.nl/bitstream/handle/2066/296343/1/296343.pdf",
-      "authors": [
-        {
-          "name": "Jean-Baptiste Belge",
-          "member": false
-        },
-        {
-          "name": "Peter C.R. Mulders",
-          "member": false
-        },
-        {
-          "name": "Linda van Diermen",
-          "member": false
-        },
-        {
-          "name": "Pascal A. Sienaert",
-          "member": true,
-          "orcid": "0000-0002-0650-415X",
-          "openalex": "A5085661145"
-        },
-        {
-          "name": "Bernard Sabbe",
-          "member": false
-        },
-        {
-          "name": "Chris Abbott",
-          "member": false
-        },
-        {
-          "name": "Indira Tendolkar",
-          "member": false
-        },
-        {
-          "name": "Didier L. Schrijvers",
-          "member": false
-        },
-        {
-          "name": "Philip van Eijndhoven",
-          "member": false
-        }
-      ],
-      "author_count": 9
-    },
-    {
-      "openalex": "W4380046755",
-      "doi": "10.3390/cancers15123091",
-      "title": "Correction: Schroyen et al. Neuroinflammation and Its Association with Cognition, Neuronal Markers and Peripheral Inflammation after Chemotherapy for Breast Cancer. Cancers 2021, 13, 4198",
-      "year": 2023,
-      "date": "2023-06-07",
-      "type": "erratum",
-      "journal": "Cancers",
-      "url": "https://doi.org/10.3390/cancers15123091",
-      "open_access_url": "https://www.mdpi.com/2072-6694/15/12/3091/pdf?version=1686130977",
-      "authors": [
-        {
-          "name": "Gwen Schroyen",
-          "member": false
-        },
-        {
-          "name": "Jeroen Blommaert",
-          "member": false
-        },
-        {
-          "name": "Donatienne Van Weehaeghe",
-          "member": false
-        },
-        {
-          "name": "Charlotte Sleurs",
-          "member": false
-        },
-        {
-          "name": "Mathieu Vandenbulcke",
-          "member": true,
-          "orcid": "0000-0001-9765-1499",
-          "openalex": "A5073952660"
-        },
-        {
-          "name": "Nina Dedoncker",
-          "member": false
-        },
-        {
-          "name": "Sigrid Hatse",
-          "member": false
-        },
-        {
-          "name": "An Goris",
-          "member": false
-        },
-        {
-          "name": "Michel J. B. Koole",
-          "member": false
-        },
-        {
-          "name": "Ann Smeets",
-          "member": false
-        },
-        {
-          "name": "Koen Van Laere",
-          "member": false
-        },
-        {
-          "name": "Stefan G. Sunaert",
-          "member": false
-        },
-        {
-          "name": "Sabine Deprez",
-          "member": false
-        }
-      ],
-      "author_count": 13
-    },
-    {
       "openalex": "W4380883717",
       "doi": "10.1002/alz.063090",
       "title": "Delphi consensus on outcome measures for Alzheimer’s disease in clinical practice",
       "year": 2023,
-      "date": "2023-06-01",
+      "date": "2023-06-16",
       "type": "conference-abstract",
       "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.063090",
@@ -10555,7 +10437,7 @@
       "doi": "10.1002/alz.062216",
       "title": "European Inter‐Societal Delphi Consensus for the biomarker‐based etiological diagnosis of neurocognitive disorders in the mild stage",
       "year": 2023,
-      "date": "2023-06-01",
+      "date": "2023-06-16",
       "type": "conference-abstract",
       "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.062216",
@@ -10705,6 +10587,126 @@
         }
       ],
       "author_count": 35
+    },
+    {
+      "openalex": "W4380894211",
+      "doi": "10.1016/j.pnpbp.2023.110809",
+      "title": "Reviewing the neurobiology of electroconvulsive therapy on a micro- meso- and macro-level",
+      "year": 2023,
+      "date": "2023-06-16",
+      "type": "review",
+      "journal": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+      "url": "https://doi.org/10.1016/j.pnpbp.2023.110809",
+      "open_access_url": "https://repository.ubn.ru.nl/bitstream/handle/2066/296343/1/296343.pdf",
+      "authors": [
+        {
+          "name": "Jean-Baptiste Belge",
+          "member": false
+        },
+        {
+          "name": "Peter C.R. Mulders",
+          "member": false
+        },
+        {
+          "name": "Linda van Diermen",
+          "member": false
+        },
+        {
+          "name": "Pascal A. Sienaert",
+          "member": true,
+          "orcid": "0000-0002-0650-415X",
+          "openalex": "A5085661145"
+        },
+        {
+          "name": "Bernard Sabbe",
+          "member": false
+        },
+        {
+          "name": "Chris Abbott",
+          "member": false
+        },
+        {
+          "name": "Indira Tendolkar",
+          "member": false
+        },
+        {
+          "name": "Didier L. Schrijvers",
+          "member": false
+        },
+        {
+          "name": "Philip van Eijndhoven",
+          "member": false
+        }
+      ],
+      "author_count": 9
+    },
+    {
+      "openalex": "W4380046755",
+      "doi": "10.3390/cancers15123091",
+      "title": "Correction: Schroyen et al. Neuroinflammation and Its Association with Cognition, Neuronal Markers and Peripheral Inflammation after Chemotherapy for Breast Cancer. Cancers 2021, 13, 4198",
+      "year": 2023,
+      "date": "2023-06-07",
+      "type": "erratum",
+      "journal": "Cancers",
+      "url": "https://doi.org/10.3390/cancers15123091",
+      "open_access_url": "https://www.mdpi.com/2072-6694/15/12/3091/pdf?version=1686130977",
+      "authors": [
+        {
+          "name": "Gwen Schroyen",
+          "member": false
+        },
+        {
+          "name": "Jeroen Blommaert",
+          "member": false
+        },
+        {
+          "name": "Donatienne Van Weehaeghe",
+          "member": false
+        },
+        {
+          "name": "Charlotte Sleurs",
+          "member": false
+        },
+        {
+          "name": "Mathieu Vandenbulcke",
+          "member": true,
+          "orcid": "0000-0001-9765-1499",
+          "openalex": "A5073952660"
+        },
+        {
+          "name": "Nina Dedoncker",
+          "member": false
+        },
+        {
+          "name": "Sigrid Hatse",
+          "member": false
+        },
+        {
+          "name": "An Goris",
+          "member": false
+        },
+        {
+          "name": "Michel J. B. Koole",
+          "member": false
+        },
+        {
+          "name": "Ann Smeets",
+          "member": false
+        },
+        {
+          "name": "Koen Van Laere",
+          "member": false
+        },
+        {
+          "name": "Stefan G. Sunaert",
+          "member": false
+        },
+        {
+          "name": "Sabine Deprez",
+          "member": false
+        }
+      ],
+      "author_count": 13
     },
     {
       "openalex": "W4365478972",
@@ -11653,6 +11655,66 @@
       "author_count": 9
     },
     {
+      "openalex": "W4312075487",
+      "doi": "10.1136/bmjopen-2022-068313",
+      "title": "Comparative efficacy, cognitive effects and acceptability of electroconvulsive therapies for the treatment of depression: protocol for a systematic review and network meta-analysis",
+      "year": 2022,
+      "date": "2022-12-22",
+      "type": "review",
+      "journal": "BMJ Open",
+      "url": "https://doi.org/10.1136/bmjopen-2022-068313",
+      "open_access_url": "https://bmjopen.bmj.com/content/bmjopen/12/12/e068313.full.pdf",
+      "authors": [
+        {
+          "name": "Stevan Nikolin",
+          "member": false
+        },
+        {
+          "name": "Kieran Owens",
+          "member": false
+        },
+        {
+          "name": "Rohan Francis‐Taylor",
+          "member": false
+        },
+        {
+          "name": "Anna Chaimani",
+          "member": false
+        },
+        {
+          "name": "Donel M Martin",
+          "member": false
+        },
+        {
+          "name": "Michael Bull",
+          "member": false
+        },
+        {
+          "name": "Harold A. Sackeïm",
+          "member": false
+        },
+        {
+          "name": "Declan M. McLoughlin",
+          "member": false
+        },
+        {
+          "name": "Pascal A. Sienaert",
+          "member": true,
+          "orcid": "0000-0002-0650-415X",
+          "openalex": "A5085661145"
+        },
+        {
+          "name": "Charles H. Kellner",
+          "member": false
+        },
+        {
+          "name": "Colleen K A Loo",
+          "member": false
+        }
+      ],
+      "author_count": 11
+    },
+    {
       "openalex": "W4311684777",
       "doi": "10.1038/s41398-022-02284-3",
       "title": "White matter changes following electroconvulsive therapy for depression: a multicenter ComBat harmonization approach",
@@ -11817,66 +11879,6 @@
         }
       ],
       "author_count": 12
-    },
-    {
-      "openalex": "W4312075487",
-      "doi": "10.1136/bmjopen-2022-068313",
-      "title": "Comparative efficacy, cognitive effects and acceptability of electroconvulsive therapies for the treatment of depression: protocol for a systematic review and network meta-analysis",
-      "year": 2022,
-      "date": "2022-12-01",
-      "type": "review",
-      "journal": "BMJ Open",
-      "url": "https://doi.org/10.1136/bmjopen-2022-068313",
-      "open_access_url": "https://bmjopen.bmj.com/content/bmjopen/12/12/e068313.full.pdf",
-      "authors": [
-        {
-          "name": "Stevan Nikolin",
-          "member": false
-        },
-        {
-          "name": "Kieran Owens",
-          "member": false
-        },
-        {
-          "name": "Rohan Francis‐Taylor",
-          "member": false
-        },
-        {
-          "name": "Anna Chaimani",
-          "member": false
-        },
-        {
-          "name": "Donel M Martin",
-          "member": false
-        },
-        {
-          "name": "Michael Bull",
-          "member": false
-        },
-        {
-          "name": "Harold A. Sackeïm",
-          "member": false
-        },
-        {
-          "name": "Declan M. McLoughlin",
-          "member": false
-        },
-        {
-          "name": "Pascal A. Sienaert",
-          "member": true,
-          "orcid": "0000-0002-0650-415X",
-          "openalex": "A5085661145"
-        },
-        {
-          "name": "Charles H. Kellner",
-          "member": false
-        },
-        {
-          "name": "Colleen K A Loo",
-          "member": false
-        }
-      ],
-      "author_count": 11
     },
     {
       "openalex": "W4307502815",
@@ -13170,7 +13172,7 @@
           "openalex": "A5055652142"
         },
         {
-          "name": "Bram Nuttin",
+          "name": "Bart Nuttin",
           "member": false
         },
         {
@@ -14701,7 +14703,7 @@
       "year": 2021,
       "date": "2021-09-28",
       "type": "article",
-      "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+      "journal": "Journal of Neurology, Neurosurgery & Psychiatry",
       "url": "https://doi.org/10.1136/jnnp-2021-327774",
       "open_access_url": "",
       "authors": [
@@ -16035,7 +16037,7 @@
       "type": "article",
       "journal": "Journal of Affective Disorders",
       "url": "https://doi.org/10.1016/j.jad.2021.04.069",
-      "open_access_url": "http://hdl.handle.net/2078.1/261287",
+      "open_access_url": "https://research.dial.uclouvain.be/bitstreams/99dffc87-4fc4-4eb8-98ea-4d296f6907d2/download",
       "authors": [
         {
           "name": "Jan-Baptist Belge",
@@ -17181,7 +17183,7 @@
       "doi": "10.1002/alz.042460",
       "title": "Alzheimer’s disease‐related necroptotic pathology: An exclusive presence of the necrosome in granulovacuolar degeneration inclusions in human and transgenic mouse brains",
       "year": 2020,
-      "date": "2020-12-01",
+      "date": "2020-12-07",
       "type": "conference-abstract",
       "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.042460",
@@ -17249,7 +17251,7 @@
       "doi": "10.1002/alz.041564",
       "title": "Regional distribution of amyloid deposition and grey matter atrophy in late‐life depression: Neuroimaging / Multi‐modal comparisons",
       "year": 2020,
-      "date": "2020-12-01",
+      "date": "2020-12-07",
       "type": "conference-abstract",
       "journal": "Alzheimer's & Dementia",
       "url": "https://doi.org/10.1002/alz.041564",
@@ -17603,7 +17605,7 @@
       "type": "article",
       "journal": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
       "url": "https://doi.org/10.1016/j.pnpbp.2020.110146",
-      "open_access_url": "http://hdl.handle.net/2078.1/246172",
+      "open_access_url": "https://research.dial.uclouvain.be/bitstreams/035f87f5-de76-47ca-bec5-4141e97b6183/download",
       "authors": [
         {
           "name": "Jan-Baptist Belge",
@@ -19666,7 +19668,7 @@
           "member": false
         },
         {
-          "name": "Amelia Versace",
+          "name": "Amelia L. Versace",
           "member": false
         },
         {
@@ -20076,7 +20078,7 @@
           "member": false
         },
         {
-          "name": "M. Stek",
+          "name": "Max L. Stek",
           "member": false
         },
         {
@@ -21657,7 +21659,7 @@
       "doi": "10.1136/bcr-2017-224017",
       "title": "Temporal glioblastoma presenting as catatonia",
       "year": 2019,
-      "date": "2019-03-01",
+      "date": "2019-03-04",
       "type": "article",
       "journal": "BMJ Case Reports",
       "url": "https://doi.org/10.1136/bcr-2017-224017",
@@ -22019,7 +22021,7 @@
       "year": 2019,
       "date": "2019-01-01",
       "type": "book-chapter",
-      "journal": "Handbook of clinical neurology",
+      "journal": "Handbook of Clinical Neurology",
       "url": "https://doi.org/10.1016/b978-0-444-64012-3.00025-3",
       "open_access_url": "https://cris.maastrichtuniversity.nl/en/publications/31b41704-eb49-44d2-830c-819e834a5637",
       "authors": [
@@ -22334,7 +22336,7 @@
           "member": false
         },
         {
-          "name": "Amelia Versace",
+          "name": "Amelia L. Versace",
           "member": false
         },
         {
@@ -23818,7 +23820,7 @@
           "member": false
         },
         {
-          "name": "Max Stek",
+          "name": "Max L. Stek",
           "member": false
         },
         {
